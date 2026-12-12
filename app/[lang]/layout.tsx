@@ -18,39 +18,6 @@ const SKIP_LABEL: Record<Locale, string> = {
   it: "Vai al contenuto",
 };
 
-// Per-locale meta keywords. (Ignored by Google, but kept coherent per language instead of
-// English on every page; the German set targets the Winterthur/Zürich local market.)
-const KEYWORDS: Record<Locale, string[]> = {
-  en: [
-    "web design Switzerland",
-    "web development Winterthur",
-    "web studio Zurich",
-    "SEO",
-    "branding",
-    "Google Business Profile",
-    "Modolo Digital Studio",
-  ],
-  de: [
-    "Webdesign Winterthur",
-    "Webagentur Zürich",
-    "Webdesigner Winterthur",
-    "Website erstellen lassen Schweiz",
-    "SEO",
-    "Branding",
-    "Google Unternehmensprofil",
-    "Modolo Digital Studio",
-  ],
-  it: [
-    "web design Svizzera",
-    "sviluppo siti Winterthur",
-    "web agency Zurigo",
-    "SEO",
-    "branding",
-    "Google Business",
-    "Modolo Digital Studio",
-  ],
-};
-
 // Poppins: font principale (navbar, body, titoli, UI)
 const poppins = Poppins({
   variable: "--font-poppins",
@@ -91,7 +58,6 @@ export async function generateMetadata({
     metadataBase: new URL(SITE.url),
     title: { default: meta.title, template: "%s | Modolo Digital Studio" },
     description: meta.description,
-    keywords: KEYWORDS[lang],
     authors: [{ name: SITE.name }],
     creator: SITE.name,
     openGraph: {
