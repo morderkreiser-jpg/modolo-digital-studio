@@ -115,9 +115,9 @@ export const SERVICE_META: Record<Locale, Record<ServiceSlug, { title: string; s
     },
     email: {
       title: "E-Mail-Marketing",
-      seoTitle: "E-Mail-Marketing einrichten",
+      seoTitle: "E-Mail-Marketing & Newsletter",
       description:
-        "Newsletter gestalten und einrichten, automatisierte Kampagnen, Zielgruppen-Segmente, mobiloptimierte Vorlagen und Messung der Ergebnisse.",
+        "Ich gestalte deinen Newsletter und richte ihn ein: automatische Kampagnen, Segmente nach Zielgruppe, Vorlagen fürs Handy und Auswertung.",
     },
   },
   it: {

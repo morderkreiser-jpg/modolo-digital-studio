@@ -30,7 +30,7 @@ const UI: Record<Locale, {
     otherAreas: "Auch tätig in",
     closingText: "Schreib mir zwei Zeilen zu deinem Betrieb. Ich sage dir, ob und wie ich helfen kann und was es kostet.",
     whatsapp: "WhatsApp",
-    social: { pre: "Dazu übernehme ich die ", link: "Social-Media-Betreuung", post: " deines Betriebs." },
+    social: { pre: "Auf Wunsch übernehme ich auch die ", link: "Social-Media-Betreuung", post: "." },
   },
   it: {
     back: "Torna alla home",
