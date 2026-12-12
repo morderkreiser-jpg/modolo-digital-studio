@@ -143,8 +143,8 @@ export const THIRD_PERSON: Record<Locale, ReadonlyArray<readonly [from: string, 
     ["Du hast immer mit mir zu tun, nie mit einem Callcenter", "Du hast immer direkt mit Francesco zu tun, nie mit einem Callcenter"],
     ["den Betrag nenne ich dir in der Offerte", "den Betrag nennt dir Francesco in der Offerte"],
     [
-      "Instagram und Facebook, betreut von mir: 8 Beiträge im Monat, Antworten auf Kommentare innert 48 Stunden und jeden Monat ein schriftlicher Bericht. Fotos und Videos mache ich selber bei dir, einmal im Quartal.",
-      "Instagram und Facebook, betreut von Francesco: 8 Beiträge im Monat, Antworten auf Kommentare innert 48 Stunden und jeden Monat ein schriftlicher Bericht. Fotos und Videos macht Francesco selber bei dir, einmal im Quartal.",
+      "Ich betreue dein Instagram und Facebook: 8 Beiträge im Monat, Antworten auf Kommentare innert 48 Stunden und jeden Monat ein schriftlicher Bericht. Fotos und Videos mache ich selber bei dir, einmal im Quartal.",
+      "Francesco betreut dein Instagram und Facebook: 8 Beiträge im Monat, Antworten auf Kommentare innert 48 Stunden und jeden Monat ein schriftlicher Bericht. Fotos und Videos macht er selber bei dir, einmal im Quartal.",
     ],
   ],
   it: [
@@ -368,7 +368,7 @@ const SERVICE_DETAILS: Record<ServiceSlug, Tri> = {
   },
   content: {
     en: "Francesco shoots the photos himself and can run Instagram and Facebook for you. Includes professional photo shoots; social media management (Instagram and Facebook, 8 posts a month, replies to comments within 48 hours, a written report every month, photos and videos shot by Francesco on site once a quarter; ads not included, 3 months minimum; the price is in Packages and prices); content planning and an editorial calendar; visual storytelling for your brand; images optimised for web and social; consistent, on-brand content. Made for your business, not bought from a stock library.",
-    de: "Die Fotos macht Francesco selber und betreut auf Wunsch auch Instagram und Facebook. Enthalten: professionelle Fotoshootings; Social-Media-Betreuung (Instagram und Facebook, 8 Beiträge im Monat, Antworten auf Kommentare innert 48 Stunden, jeden Monat ein schriftlicher Bericht, Fotos und Videos macht Francesco selber vor Ort, einmal im Quartal; ohne Werbeanzeigen, mindestens 3 Monate; der Preis steht unter Pakete und Preise); Content-Planung und Redaktionskalender; visuelles Storytelling für deine Marke; optimierte Bilder für Web und Social; konsistenter, markengerechter Content. Für deinen Betrieb gemacht, nicht aus einer Bilddatenbank gekauft.",
+    de: "Francesco macht die Fotos selber und betreut auf Wunsch auch Instagram und Facebook. Enthalten: professionelle Fotoshootings; Social-Media-Betreuung (Instagram und Facebook, 8 Beiträge im Monat, Antworten auf Kommentare innert 48 Stunden, jeden Monat ein schriftlicher Bericht, einmal im Quartal Fotos und Videos, von Francesco vor Ort gemacht; ohne Werbeanzeigen, mindestens 3 Monate; der Preis steht unter Pakete und Preise); Content-Planung und Redaktionskalender; visuelles Storytelling für deine Marke; optimierte Bilder für Web und Social; konsistenter, markengerechter Content. Für deinen Betrieb gemacht, nicht aus einer Bilddatenbank gekauft.",
     it: "le foto le fa Francesco e, se vuoi, segue lui anche Instagram e Facebook. Comprende shooting fotografici professionali; gestione social (Instagram e Facebook, 8 post al mese, risposta ai commenti entro 48 ore, un report scritto ogni mese, foto e video fatti da Francesco sul posto, una volta ogni tre mesi; inserzioni escluse, minimo 3 mesi; il prezzo è in Pacchetti e prezzi); pianificazione contenuti e calendario editoriale; visual storytelling per il tuo brand; immagini ottimizzate per web e social; contenuti coerenti e in linea con il brand. Fatti per la tua attività, non comprati da una banca di immagini.",
   },
   ads: {
