@@ -20,7 +20,7 @@ export const FAQS: Record<Locale, QA[]> = {
     { q: "Gehört mir die Website danach?",
       a: "Ja. Nach der Schlusszahlung gehören dir Domain, Dateien und Zugänge. Willst du eines Tages mit jemand anderem weiterarbeiten, nimmst du alles mit. Bei vielen Abo-Angeboten ist die Website weg, sobald du nicht mehr zahlst, mitsamt deinen Fotos und Texten." },
     { q: "Muss ich ein Abo abschliessen?",
-      a: "Nein, nicht bei mir. Betreuung kannst du dazunehmen, ab CHF 49 im Monat, Pflicht ist sie nie. Ohne Betreuung verrechne ich spätere Änderungen nach Aufwand, CHF 120 pro Stunde. Domain und Hosting kosten wie bei jeder Website etwas pro Jahr; den Betrag nenne ich dir in der Offerte." },
+      a: "Für die Website nein, nicht bei mir. Betreuung kannst du dazunehmen, ab CHF 49 im Monat, Pflicht ist sie nie. Die Social-Media-Betreuung ist ein eigenes Angebot, mindestens 3 Monate. Ohne Betreuung verrechne ich spätere Änderungen nach Aufwand, CHF 120 pro Stunde. Domain und Hosting kosten wie bei jeder Website etwas pro Jahr; den Betrag nenne ich dir in der Offerte." },
     { q: "In welcher Sprache läuft das?",
       a: "Auf Deutsch, Italienisch oder Englisch, wie es dir lieber ist. Das meiste machen wir schriftlich, per WhatsApp und E-Mail, so hast du alles schwarz auf weiss. Wenn ich für Fotos vorbeikomme, sprechen wir Hochdeutsch oder Italienisch." },
   ],
@@ -34,7 +34,7 @@ export const FAQS: Record<Locale, QA[]> = {
     { q: "Il sito resta mio?",
       a: "Sì. Dopo il saldo dominio, file e accessi sono tuoi. Se un giorno vuoi lavorare con qualcun altro, ti porti via tutto. Con molti abbonamenti il sito sparisce il giorno in cui smetti di pagare, con dentro le tue foto e i tuoi testi." },
     { q: "Devo fare un abbonamento?",
-      a: "No, con me no. L'assistenza puoi aggiungerla, da CHF 49 al mese, ma non è mai obbligatoria. Senza assistenza le modifiche successive le conto a ore, CHF 120 l'ora. Dominio e hosting hanno un costo annuale, come per ogni sito: te lo indico nell'offerta." },
+      a: "Per il sito no, con me no. L'assistenza puoi aggiungerla, da CHF 49 al mese, ma non è mai obbligatoria. La gestione social è un servizio a parte, minimo 3 mesi. Senza assistenza le modifiche successive le conto a ore, CHF 120 l'ora. Dominio e hosting hanno un costo annuale, come per ogni sito: te lo indico nell'offerta." },
     { q: "In che lingua lavoriamo?",
       a: "In italiano: è la mia lingua. Con i clienti svizzeri scrivo anche in tedesco, e in inglese se serve. Quasi tutto passa per iscritto, su WhatsApp e per e-mail, così hai tutto nero su bianco." },
   ],
@@ -48,7 +48,7 @@ export const FAQS: Record<Locale, QA[]> = {
     { q: "Do I own the website?",
       a: "Yes. After the final payment the domain, files and logins are yours. If you ever want to work with someone else, you take everything with you. With many subscription offers the website disappears the day you stop paying, along with your photos and texts." },
     { q: "Do I need a subscription?",
-      a: "Not with me. Care is optional, from CHF 49 a month. Without it, I bill later changes at CHF 120 per hour. Domain and hosting cost something every year, as with any website; I give you the amount in the offer." },
+      a: "Not for the website, not with me. Care is optional, from CHF 49 a month. Social media management is a separate service, 3 months minimum. Without it, I bill later changes at CHF 120 per hour. Domain and hosting cost something every year, as with any website; I give you the amount in the offer." },
     { q: "Which language do we work in?",
       a: "English, German or Italian, whichever you prefer. Most of it happens in writing, on WhatsApp and by e-mail, so you have everything in black and white. When I come by for photos, we speak German or Italian." },
   ],
@@ -70,7 +70,7 @@ export const SERVICE_META: Record<Locale, Record<ServiceSlug, { title: string; d
     content: {
       title: "Content & Visual",
       description:
-        "Photos I shoot myself, and Instagram and Facebook run by me. Content made for your business, not bought from a stock library.",
+        "I take the photos myself, and I run Instagram and Facebook for you. Content made for your business, not bought from a stock library.",
     },
     ads: {
       title: "Advertising",
@@ -97,7 +97,7 @@ export const SERVICE_META: Record<Locale, Record<ServiceSlug, { title: string; d
     content: {
       title: "Fotos & Social Media",
       description:
-        "Fotos, die ich selber mache, und Instagram und Facebook, von mir betreut. Inhalte für deinen Betrieb, nicht aus einer Bilddatenbank.",
+        "Fotos mache ich selber, Instagram und Facebook betreue ich für dich. Inhalte für deinen Betrieb, nicht aus einer Bilddatenbank.",
     },
     ads: {
       title: "Werbung",
@@ -124,7 +124,7 @@ export const SERVICE_META: Record<Locale, Record<ServiceSlug, { title: string; d
     content: {
       title: "Foto e social media",
       description:
-        "Foto che faccio io, e Instagram e Facebook seguiti da me. Contenuti fatti per la tua attività, non comprati da una banca di immagini.",
+        "Le foto le faccio io, Instagram e Facebook li seguo io per te. Contenuti per la tua attività, non presi da una banca di immagini.",
     },
     ads: {
       title: "Pubblicità",
