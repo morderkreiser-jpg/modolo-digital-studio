@@ -87,7 +87,7 @@ export const OFFER: Record<Locale, OfferCopy> = {
       },
     ],
     footnote: (p) =>
-      `Ausserdem: Online-Terminbuchung einrichten, ${p.booking}; das Abo des Buchungstools zahlst du direkt beim Anbieter. Signature, von Hand programmiert (Next.js) und mehrsprachig: ab ${p.signature}. Betreuung ab ${p.care} im Monat, nie Pflicht. Social-Media-Betreuung: ${p.social} im Monat, mindestens 3 Monate, ohne Werbeanzeigen. Zahlung: die Hälfte beim Start, die Hälfte bei der Lieferung.`,
+      `Ausserdem: Online-Terminbuchung einrichten, ${p.booking}; das Abo des Buchungstools zahlst du direkt beim Anbieter. Signature, von Hand programmiert (Next.js) und mehrsprachig: ab ${p.signature}. Website-Betreuung ab ${p.care} im Monat, nie Pflicht. Social-Media-Betreuung: ${p.social} im Monat, mindestens 3 Monate, ohne Werbeanzeigen. Zahlung: die Hälfte beim Start, die Hälfte bei der Lieferung.`,
     allPrices: "Alle Preise und Details",
     newTab: "(öffnet in neuem Tab)",
     more: "Was dazugehört",
