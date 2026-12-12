@@ -198,7 +198,7 @@ const content: Record<Slug, Record<Lang, Service>> = {
     en: {
       title: "Content & Visual",
       intro:
-        "Great content makes your brand come alive. I shoot the photos myself, and I can run Instagram and Facebook for you too. Visuals and stories that engage your audience, made for your business and not bought from a stock library.",
+        "I shoot the photos for your business myself instead of buying them from a stock library. If you like, I can run your Instagram and Facebook too.",
       includes: [
         "Professional photo shoots",
         "Social media management: Instagram and Facebook, 8 posts a month",
@@ -216,7 +216,7 @@ const content: Record<Slug, Record<Lang, Service>> = {
     de: {
       title: "Fotos & Social Media",
       intro:
-        "Guter Content erweckt deine Marke zum Leben. Die Fotos mache ich selber, und auf Wunsch betreue ich auch deinen Auftritt auf Instagram und Facebook. Visuals und Geschichten für deinen Betrieb, nicht aus einer Bilddatenbank gekauft.",
+        "Die Fotos für deinen Betrieb mache ich selber, statt sie aus einer Bilddatenbank zu kaufen. Auf Wunsch betreue ich auch deinen Auftritt auf Instagram und Facebook.",
       includes: [
         "Professionelle Fotoshootings",
         "Social-Media-Betreuung: Instagram und Facebook, 8 Beiträge im Monat",
@@ -234,7 +234,7 @@ const content: Record<Slug, Record<Lang, Service>> = {
     it: {
       title: "Foto e social media",
       intro:
-        "I buoni contenuti danno vita al tuo brand. Le foto le faccio io e, se vuoi, seguo io anche Instagram e Facebook. Visual e storie fatte per la tua attività, non comprate da una banca di immagini.",
+        "Le foto per la tua attività le faccio io, invece di comprarle da una banca di immagini. Se vuoi, seguo io anche i tuoi profili su Instagram e Facebook.",
       includes: [
         "Shooting fotografici professionali",
         "Gestione social: Instagram e Facebook, 8 post al mese",
