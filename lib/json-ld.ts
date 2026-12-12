@@ -277,7 +277,7 @@ export function pricingGraph(locale: Locale, region: Region = DEFAULT_REGION) {
   const items = [
     ...WEBSITES.items.map((it) => offer(it.name[locale], it.desc[locale], it.price[region], it.from, false, region)),
     ...CARE.plans.map((p) => offer(p.name, undefined, p.price[region], false, true, region)),
-    ...BRANDING.items.map((it) => offer(it.name[locale], it.desc[locale], it.price[region], it.from, false, region)),
+    ...BRANDING.items.map((it) => offer(it.name[locale], it.desc[locale], it.price[region], it.from, it.recurring === true, region)),
   ];
   return {
     "@context": "https://schema.org",
