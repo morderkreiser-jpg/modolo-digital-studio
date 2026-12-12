@@ -55,86 +55,101 @@ export const FAQS: Record<Locale, QA[]> = {
 };
 
 // SEO title + description per service, per locale (for <title>/description and Service JSON-LD).
-export const SERVICE_META: Record<Locale, Record<ServiceSlug, { title: string; description: string }>> = {
+export const SERVICE_META: Record<Locale, Record<ServiceSlug, { title: string; seoTitle: string; description: string }>> = {
   en: {
     web: {
       title: "Web & Development",
+      seoTitle: "Website Design & Development",
       description:
-        "Fast, modern websites optimised for local SEO and Google Business. Web design and development for businesses across Switzerland.",
+        "Websites that load fast on a phone and show what a customer needs to know: offer, prices, opening hours, contact. With local SEO.",
     },
     brand: {
       title: "Brand & Identity",
+      seoTitle: "Logo & Brand Identity",
       description:
         "Memorable visual identities: logo design, colour and typography systems, brand guidelines, business cards and flyers ready for print.",
     },
     content: {
       title: "Content & Visual",
+      seoTitle: "Social Media Management & Photos",
       description:
         "I take the photos myself; I don't buy them from a stock library. I can also run your Instagram and Facebook for you.",
     },
     ads: {
       title: "Advertising",
+      seoTitle: "Google Ads & Meta Ads",
       description:
-        "Google Ads and Meta campaigns for local businesses: graphics, flyers, short video and a landing page built to convert. Fixed price, your budget stays on your account.",
+        "Google Ads and Meta campaigns for local businesses: graphics, flyers, short video and a landing page. Fixed price, your budget stays on your account.",
     },
     email: {
       title: "Email Marketing",
+      seoTitle: "Email Marketing & Newsletters",
       description:
-        "Newsletters and automated email campaigns that turn contacts into customers and grow your business.",
+        "Newsletter design and setup, automated campaigns, audience segments, mobile-friendly templates and tracking of the results.",
     },
   },
   de: {
     web: {
       title: "Web & Entwicklung",
+      seoTitle: "Website erstellen lassen",
       description:
-        "Schnelle, moderne Websites, optimiert für lokales SEO und Google Business. Webdesign und Entwicklung für Unternehmen in der ganzen Schweiz.",
+        "Websites, die auf dem Handy schnell laden und zeigen, was Kunden wissen müssen: Angebot, Preise, Öffnungszeiten, Kontakt. Mit lokalem SEO.",
     },
     brand: {
       title: "Marke & Identität",
+      seoTitle: "Logo & Markenidentität",
       description:
         "Einprägsame visuelle Identitäten: Logodesign, Farb- und Typografiesysteme, Markenrichtlinien, Visitenkarten und Flyer druckfertig.",
     },
     content: {
       title: "Fotos & Social Media",
+      seoTitle: "Social-Media-Betreuung & Fotos",
       description:
         "Fotos mache ich selber, aus der Bilddatenbank kaufe ich keine. Instagram und Facebook betreue ich für dich.",
     },
     ads: {
       title: "Werbung",
+      seoTitle: "Google Ads & Meta-Werbung",
       description:
-        "Kampagnen bei Google Ads und Meta für lokale Betriebe: Sujets, Flyer, kurzes Video und eine Landingpage, die wirkt. Fixpreis, dein Budget bleibt auf deinem Konto.",
+        "Kampagnen bei Google Ads und Meta für lokale Betriebe: Sujets, Flyer, kurzes Video und Landingpage. Fixpreis, dein Budget bleibt auf deinem Konto.",
     },
     email: {
       title: "E-Mail-Marketing",
+      seoTitle: "E-Mail-Marketing einrichten",
       description:
-        "Newsletter und automatisierte E-Mail-Kampagnen, die Kontakte in Kunden verwandeln und dein Geschäft wachsen lassen.",
+        "Newsletter gestalten und einrichten, automatisierte Kampagnen, Zielgruppen-Segmente, mobiloptimierte Vorlagen und Messung der Ergebnisse.",
     },
   },
   it: {
     web: {
       title: "Web & Sviluppo",
+      seoTitle: "Realizzazione siti web",
       description:
-        "Siti web veloci e moderni, ottimizzati per la SEO locale e Google Business. Web design e sviluppo per aziende in tutta la Svizzera.",
+        "Siti che si aprono veloci sul telefono e mostrano quello che il cliente deve sapere: offerta, prezzi, orari, contatti. Con la SEO locale.",
     },
     brand: {
       title: "Brand & Identità",
+      seoTitle: "Logo e identità del brand",
       description:
         "Identità visive memorabili: design del logo, sistemi di colore e tipografia, linee guida del brand, biglietti da visita e flyer pronti per la stampa.",
     },
     content: {
       title: "Foto e social media",
+      seoTitle: "Gestione social e foto",
       description:
         "Le foto le faccio io, non le compro da una banca di immagini. Instagram e Facebook li seguo io per te.",
     },
     ads: {
       title: "Pubblicità",
+      seoTitle: "Google Ads e pubblicità Meta",
       description:
-        "Campagne Google Ads e Meta per attività locali: grafiche, flyer, video brevi e una landing page fatta per convertire. Prezzo fisso, il budget resta sul tuo account.",
+        "Campagne Google Ads e Meta per attività locali: grafiche, flyer, video brevi e landing page. Prezzo fisso, il budget resta sul tuo account.",
     },
     email: {
       title: "E-mail marketing",
+      seoTitle: "E-mail marketing e newsletter",
       description:
-        "Newsletter e campagne email automatizzate che trasformano i contatti in clienti e fanno crescere il tuo business.",
+        "Newsletter progettate e configurate, campagne automatizzate, segmentazione del pubblico, template per mobile e monitoraggio dei risultati.",
     },
   },
 };
@@ -151,7 +166,7 @@ export const HOME_META: Record<Locale, { title: string; description: string }> =
   it: {
     title: "Web designer a Winterthur e Zurigo, in italiano | Modolo",
     description:
-      "Sistemo i profili Google e creo siti per attività a Winterthur e Zurigo. Si parla italiano. Prezzo fisso, per iscritto prima di iniziare. Tratti solo con me.",
+      "Sistemo i profili Google e creo siti per attività a Winterthur e Zurigo, in italiano. Prezzo fisso, per iscritto prima di iniziare. Tratti solo con me.",
   },
   en: {
     title: "Web Design Winterthur & Zürich – from CHF 1’690 | Modolo",

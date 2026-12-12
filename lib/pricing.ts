@@ -107,7 +107,7 @@ export const PRICING_UI: Record<
     metaTitle: "Prezzi dei siti in CHF",
     currencyLabel: "Valuta",
     metaDescription:
-      "Prezzi fissi in CHF per profili Google, siti web, assistenza e branding. In più si pagano solo dominio e hosting, una volta all'anno. Web design da Winterthur.",
+      "Prezzi fissi in CHF per profili Google, siti, assistenza e branding. In più solo dominio e hosting, una volta all'anno. Web design da Winterthur.",
     heading1: "Servizi e ",
     headingAccent: "prezzi",
     subtitle: "Prezzi in {cur} · prezzi fissi, in più solo dominio e hosting all'anno · validi 2026",

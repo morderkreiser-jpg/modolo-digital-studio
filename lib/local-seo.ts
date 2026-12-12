@@ -33,7 +33,7 @@ export const LOCAL_AREAS: Record<CitySlug, LocalArea> = {
     areaServedName: "Winterthur",
     navLabel: { de: "Winterthur", it: "Winterthur", en: "Winterthur" },
     metaTitle: {
-      de: "Webdesigner in Winterthur",
+      de: "Website erstellen lassen, Winterthur",
       it: "Web designer a Winterthur",
       en: "Web designer in Winterthur",
     },
@@ -68,7 +68,7 @@ export const LOCAL_AREAS: Record<CitySlug, LocalArea> = {
     areaServedName: "Zürich",
     navLabel: { de: "Zürich", it: "Zurigo", en: "Zürich" },
     metaTitle: {
-      de: "Webdesigner für Zürich",
+      de: "Webdesign Zürich für kleine Betriebe",
       it: "Web designer per Zurigo",
       en: "Web designer for Zürich",
     },
@@ -103,7 +103,7 @@ export const LOCAL_AREAS: Record<CitySlug, LocalArea> = {
     areaServedName: "Switzerland",
     navLabel: { de: "Schweiz", it: "Svizzera", en: "Switzerland" },
     metaTitle: {
-      de: "Website erstellen lassen in der Schweiz",
+      de: "Website erstellen lassen, Schweiz",
       it: "Farsi fare un sito in Svizzera",
       en: "Get a website built in Switzerland",
     },

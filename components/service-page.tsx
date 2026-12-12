@@ -71,6 +71,13 @@ const ui: Record<
   },
 };
 
+// Short line after the intro of the "web" page, with the link to the Winterthur page.
+const WEB_LOCAL: Record<Lang, { pre: string; link: string; post: string }> = {
+  de: { pre: "Ich arbeite von Winterthur aus. Mehr zu ", link: "Webdesign in Winterthur", post: "." },
+  it: { pre: "Lavoro da Winterthur. Di più su ", link: "web design a Winterthur", post: "." },
+  en: { pre: "I work from Winterthur. More on ", link: "web design in Winterthur", post: "." },
+};
+
 type Service = {
   title: string;
   intro: string;
@@ -402,7 +409,19 @@ export default function ServicePage({ slug, lang }: { slug: Slug; lang: Lang }) 
           <span className="micro-caps tnum text-[#17130e]/70">{num} / {pad(SERVICE_SLUGS.length)}</span>
         </div>
         <h1 className="page-h1 display-space mt-5 text-[#17130e]">{s.title}</h1>
-        <p className="mt-7 max-w-3xl text-lg font-light leading-relaxed text-[#17130e]/65 md:text-xl">{s.intro}</p>
+        <p className="mt-7 max-w-3xl text-lg font-light leading-relaxed text-[#17130e]/65 md:text-xl">
+          {s.intro}
+          {slug === "web" && (
+            <>
+              {" "}
+              {WEB_LOCAL[lang].pre}
+              <Link href={localizedHref(lang, "/webdesign/winterthur")} className="underline decoration-[var(--gilt)]/50 underline-offset-4 transition-colors hover:text-[#17130e]">
+                {WEB_LOCAL[lang].link}
+              </Link>
+              {WEB_LOCAL[lang].post}
+            </>
+          )}
+        </p>
       </section>
 
       {/* INCLUDES */}
