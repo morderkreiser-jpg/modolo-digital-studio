@@ -34,7 +34,7 @@ export const FOOTER: Record<Locale, FooterCopy> = {
   it: {
     nap: ["Modolo Digital Studio", "Francesco Modolo", "Scheideggstrasse 18, 8400 Winterthur", "WhatsApp +41 77 223 79 00", "info@modolodigitalstudio.ch"],
     googleLink: "Vedi il profilo Google",
-    regionItLine: "Italia: Via Toniolo 17, 31020 San Vendemiano (TV)",
+    regionItLine: "Italia: Via Toniolo 17, 31020 San Vendemiano (TV) · +39 350 584 2579",
     servicesHeading: "Servizi",
     allPrices: "Tutti i prezzi",
     citiesHeading: "Dove lavoro",

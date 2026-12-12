@@ -328,21 +328,21 @@ const ABOUT: Tri = {
   en: [
     "- Modolo Digital Studio is the web studio of Francesco Modolo (founder, web designer and developer), a sole proprietorship based in Winterthur, Switzerland.",
     "- He builds websites, sorts out Google profiles and makes brands and content for small local businesses and professionals, for example restaurants, shops and beauty studios.",
-    "- He has been building websites for small businesses across Switzerland for over four years. Code, design and SEO he does himself, and he takes the photos himself too (for example the 8–10 photos of the on-site Google profile); when a project needs it, for bigger shoots or video, a trusted professional photographer and videomaker joins him.",
+    "- He has been building websites for small businesses across Switzerland for over four years. Code, design and SEO he does himself, and the photos and videos too (for example the 8–10 photos of the on-site Google profile, or the shoots for social media management).",
     "- He takes on only a few projects at a time and handles each one personally, from the first message to the day the site goes live. Clients always deal with him: no agency, no call centre.",
     "- Most of the work happens online, with written updates; when it makes sense he meets clients in person.",
   ].join("\n"),
   de: [
     "- Modolo Digital Studio ist das Web-Studio von Francesco Modolo (Gründer, Webdesigner und Entwickler), ein Einzelunternehmen mit Sitz in Winterthur.",
     "- Er baut Websites, bringt Google-Profile in Ordnung und gestaltet Marken und Inhalte für kleine lokale Betriebe und Fachleute, zum Beispiel Restaurants, Läden und Kosmetikstudios.",
-    "- Seit über vier Jahren baut er Websites für kleine Betriebe in der ganzen Schweiz. Code, Design und SEO macht er selbst, die Fotos ebenfalls (zum Beispiel die acht bis zehn Fotos beim Google-Profil vor Ort); wenn ein Projekt es braucht, etwa für grössere Shootings oder Videos, holt er einen Fotografen und Videomaker dazu, dem er vertraut.",
+    "- Seit über vier Jahren baut er Websites für kleine Betriebe in der ganzen Schweiz. Code, Design und SEO macht er selbst, die Fotos und Videos ebenfalls (zum Beispiel die acht bis zehn Fotos beim Google-Profil vor Ort oder die Aufnahmen für die Social-Media-Betreuung).",
     "- Er nimmt nur wenige Projekte auf einmal an und betreut jedes persönlich, von der ersten Nachricht bis zum Tag, an dem die Website online geht. Ansprechperson ist immer er: keine Agentur, kein Callcenter.",
     "- Der grösste Teil läuft online, mit schriftlichen Updates; wenn es Sinn macht, trifft er Kundinnen und Kunden persönlich.",
   ].join("\n"),
   it: [
     "- Modolo Digital Studio è lo studio web di Francesco Modolo (fondatore, web designer e sviluppatore), ditta individuale con sede a Winterthur, in Svizzera.",
     "- Costruisce siti, sistema profili Google e cura brand e contenuti per piccole attività locali e professionisti, per esempio ristoranti, negozi e centri estetici.",
-    "- Da oltre quattro anni costruisce siti per piccole attività in tutta la Svizzera. Codice, design e SEO li fa lui, e anche le foto (per esempio le 8–10 foto del Profilo Google da te); quando un progetto lo richiede, per shooting più grandi o video, lo affianca un fotografo e videomaker di fiducia.",
+    "- Da oltre quattro anni costruisce siti per piccole attività in tutta la Svizzera. Codice, design e SEO li fa lui, e anche le foto e i video (per esempio le 8–10 foto del Profilo Google da te o le riprese per la gestione social).",
     "- Prende pochi progetti alla volta e li segue uno per uno di persona, dal primo messaggio al giorno in cui il sito va online. Il referente è sempre lui: niente agenzia, niente call center.",
     "- Gran parte del lavoro è online, con aggiornamenti scritti; quando ha senso incontra i clienti di persona.",
   ].join("\n"),
@@ -597,7 +597,7 @@ function createKnowledge(): KnowledgeBase {
       title: { en: "About Modolo Digital Studio", de: "Über Modolo Digital Studio", it: "Chi è Modolo Digital Studio" },
       content: ABOUT,
       source:
-        "components/legal-page.tsx:75,108,141 (sole proprietorship, Winterthur); lib/site.ts:19; lib/local-seo.ts:48-52 winterthur.intro (restaurants, shops, beauty studios); content/home/about.ts:29,44,59 (few projects, first message to go-live, one contact, specialists when a job needs them) and :36,51,66 (4+ years; code, design and SEO himself); photos taken by him: lib/pricing.ts WEBSITES (Google Profile On Site), components/service-page.tsx:201,219,237, lib/local-seo.ts:55-57, content/home/offer.ts rungs (rung 1 `second`); photographer and videomaker for bigger shoots and video: content/home/about.ts:29,36,44,51,59,66; lib/pricing.ts INCLUDED (no call centre); lib/local-seo.ts:119-121 (online, written updates, in person)",
+        "components/legal-page.tsx:75,108,141 (sole proprietorship, Winterthur); lib/site.ts:19; lib/local-seo.ts:48-52 winterthur.intro (restaurants, shops, beauty studios); content/home/about.ts:29,44,59 (few projects, first message to go-live, one contact, photos and videos shot by him) and :36,51,66 (4+ years; code, design and SEO himself); photos taken by him: lib/pricing.ts WEBSITES (Google Profile On Site), components/service-page.tsx:201,219,237, lib/local-seo.ts:55-57, content/home/offer.ts rungs (rung 1 `second`); photos and videos by him, no outside photographer (his answer of 12.12.2026): content/home/about.ts:29,36,44,51,59,66; lib/pricing.ts INCLUDED (no call centre); lib/local-seo.ts:119-121 (online, written updates, in person)",
     },
     {
       id: "services",

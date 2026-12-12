@@ -74,8 +74,8 @@ const ui: Record<
 // Short line after the intro of the "web" page, with the link to the Winterthur page.
 const WEB_LOCAL: Record<Lang, { pre: string; link: string; post: string }> = {
   de: { pre: "Ich arbeite von ", link: "Winterthur", post: " aus." },
-  it: { pre: "Lavoro da Winterthur. Di più su ", link: "web design a Winterthur", post: "." },
-  en: { pre: "I work from Winterthur. More on ", link: "web design in Winterthur", post: "." },
+  it: { pre: "Lavoro da ", link: "Winterthur", post: "." },
+  en: { pre: "I work from ", link: "Winterthur", post: "." },
 };
 
 type Service = {

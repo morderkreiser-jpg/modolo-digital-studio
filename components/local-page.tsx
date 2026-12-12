@@ -43,7 +43,7 @@ const UI: Record<Locale, {
     otherAreas: "Attivo anche a",
     closingText: "Scrivimi due righe sulla tua attività. Ti dico se e come posso aiutarti, e quanto costa.",
     whatsapp: "WhatsApp",
-    social: { pre: "Mi occupo anche della ", link: "gestione social", post: " della tua attività." },
+    social: { pre: "Se vuoi, mi occupo anche della ", link: "gestione social", post: "." },
   },
   en: {
     back: "Back to home",
@@ -56,7 +56,7 @@ const UI: Record<Locale, {
     otherAreas: "Also serving",
     closingText: "Send me two lines about your business. I'll tell you whether and how I can help, and what it costs.",
     whatsapp: "WhatsApp",
-    social: { pre: "I also handle your ", link: "social media management", post: "." },
+    social: { pre: "If you like, I also take care of ", link: "social media management", post: "." },
   },
 };
 

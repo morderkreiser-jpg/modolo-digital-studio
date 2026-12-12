@@ -129,8 +129,12 @@ export function homeGraph(locale: Locale) {
     address: postalAddressIt,
     hasMap: googleItMapUrl,
     sameAs: [googleItMapUrl],
+    // The San Vendemiano profile shows its address to everyone, and from 12.12.2026 so does the footer
+    // of the Italian pages (Francesco's choice). Pin and hours as on that profile (Google Maps, 12.12.2026).
+    geo: { "@type": "GeoCoordinates", latitude: 45.8876428, longitude: 12.3272145 },
+    openingHoursSpecification: OPENING_HOURS_CH,
     areaServed: { "@type": "Country", name: "Italy" },
-    inLanguage: "it",
+    knowsLanguage: ["it"],
     parentOrganization: { "@id": `${SITE.url}/#organization` },
   };
   return {
