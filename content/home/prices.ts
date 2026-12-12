@@ -32,8 +32,8 @@ export function formatPrice(amount: number, region: Region, locale: Locale): str
 export function buildPrices(region: Region, locale: Locale): Prices {
   const it = WEBSITES.items;
   const f = (n: number) => formatPrice(n, region, locale);
-  const social = BRANDING.items.find((item) => item.name.en === "Social media management");
-  if (!social) throw new Error("lib/pricing.ts: Social media management is missing from BRANDING.items");
+  const social = BRANDING.items.find((item) => item.recurring);
+  if (!social) throw new Error("lib/pricing.ts: the monthly item (recurring: true) is missing from BRANDING.items");
   return {
     start: f(it[0].price[region]),
     onSite: f(it[1].price[region]),
