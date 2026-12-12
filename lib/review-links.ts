@@ -30,11 +30,12 @@ const LOCALITY: Record<ReviewProfile, string> = {
 // search.google.com/local/writereview?placeid=ChIJLfH5iSWZmkcR04-71ASOXUI — the Winterthur
 // profile, review box first, no intermediate tap for a signed-in phone.
 //
-// San Vendemiano is still unset: it falls through to the Maps search, which costs one extra tap
-// but is never a dead end. Drop its g.page link in here when the panel gives it.
+// San Vendemiano uses the same writereview format, built from its place id (checked on Google Maps
+// on 12 Dec 2026: "Modolo Digital Studio", Via Toniolo 17, 31020 San Vendemiano TV). If the panel's
+// own g.page link is ever preferred, set GOOGLE_REVIEW_IT (see below) or replace it here.
 const DEFAULT_LINK: Record<ReviewProfile, string | undefined> = {
   ch: "https://g.page/r/CdOPu9QEjl1CEBM/review",
-  it: undefined,
+  it: "https://search.google.com/local/writereview?placeid=ChIJIRYYT0sVeUcRZpotKwN7Sdk",
 };
 
 /**
@@ -63,6 +64,8 @@ export function reviewTarget(profile: ReviewProfile): string {
 
 // The Winterthur profile's Google place id, from the verified writereview URL above.
 const PLACE_ID_CH = "ChIJLfH5iSWZmkcR04-71ASOXUI";
+// The San Vendemiano profile's Google place id, from the writereview URL above.
+const PLACE_ID_IT = "ChIJIRYYT0sVeUcRZpotKwN7Sdk";
 
 /**
  * Where to send someone to READ the reviews — not to write one.
@@ -76,10 +79,11 @@ const PLACE_ID_CH = "ChIJLfH5iSWZmkcR04-71ASOXUI";
  * `?q=place_id:` is Google's documented Maps URL form and survives link-scheme changes better
  * than the g.page short links; SITE.googleBusiness (env) overrides it when set.
  */
-export function googleProfileUrl(): string {
-  const configured = process.env.NEXT_PUBLIC_GOOGLE_BUSINESS_URL?.trim();
+export function googleProfileUrl(profile: ReviewProfile = "ch"): string {
+  // The env override names the Winterthur profile only.
+  const configured = profile === "ch" ? process.env.NEXT_PUBLIC_GOOGLE_BUSINESS_URL?.trim() : undefined;
   if (configured) return configured;
-  return `https://www.google.com/maps/place/?q=place_id:${PLACE_ID_CH}`;
+  return `https://www.google.com/maps/place/?q=place_id:${profile === "ch" ? PLACE_ID_CH : PLACE_ID_IT}`;
 }
 
 /** True when a real Google review link exists (env or built in) rather than the Maps fallback. */

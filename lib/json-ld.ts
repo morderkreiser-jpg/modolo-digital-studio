@@ -5,7 +5,7 @@ import { SITE } from "./site";
 import { FAQS, SERVICE_META } from "./site-data";
 import type { ServiceSlug } from "./site";
 import { localizedHref, type Locale } from "./i18n";
-import { WEBSITES, CARE, BRANDING } from "./pricing";
+import { WEBSITES, CARE, BRANDING, PRICING_UI } from "./pricing";
 import { DEFAULT_REGION, type Region } from "./region";
 import { LOCAL_AREAS, type CitySlug } from "./local-seo";
 import { googleProfileUrl } from "./review-links";
@@ -31,19 +31,14 @@ const postalAddressIt = {
   addressCountry: SITE.addressIt.country,
 };
 
-const SERVICES_LABEL: Record<Locale, string> = {
-  en: "Services",
-  de: "Leistungen",
-  it: "Servizi",
-};
+// Name of the /prezzi page as the page itself shows it (its H1), per locale: "Leistungen & Preise".
+const pricingPageName = (locale: Locale) => PRICING_UI[locale].heading1 + PRICING_UI[locale].headingAccent;
 
-const geoCoordinates = {
-  "@type": "GeoCoordinates",
-  latitude: SITE.address.geo.latitude,
-  longitude: SITE.address.geo.longitude,
-};
+// The cities on the service area of the Winterthur Google Business Profile.
+const SERVICE_AREA_CH = ["Winterthur", "Zürich", "St. Gallen", "Schaffhausen", "Frauenfeld"];
 
-// TODO(Francesco): confirm real opening hours (or switch to by-appointment) before deploy.
+// Mon-Fri 9-18: the hours on the Winterthur Google Business Profile (checked 12 Dec 2026).
+// There is no geo on purpose: the profile hides the street address, so the pin must not be published.
 const OPENING_HOURS_CH = [
   {
     "@type": "OpeningHoursSpecification",
@@ -61,13 +56,15 @@ const googleBusinessSameAs = SITE.googleBusiness ? [SITE.googleBusiness] : [];
 // NEXT_PUBLIC_GOOGLE_BUSINESS_URL on purpose: that variable also switches on the placeholder geo
 // and opening hours below, which must first be replaced with the real pin and hours (seo-perf §4).
 const googleMapUrl = googleProfileUrl();
-const organizationSameAs = [...new Set([SITE.instagram, googleMapUrl, ...googleBusinessSameAs])];
+// Same form for the San Vendemiano profile (place_id).
+const googleItMapUrl = googleProfileUrl("it");
+const organizationSameAs = [...new Set([SITE.instagram, SITE.facebook, googleMapUrl, ...googleBusinessSameAs])];
 
-// geo + opening hours are only emitted once the Google Business Profile is configured — that's
-// when the exact map pin and hours have been confirmed. Until then they're omitted (never wrong):
-// set NEXT_PUBLIC_GOOGLE_BUSINESS_URL AND replace the placeholder coords/hours with the real ones.
+// Opening hours are only emitted once the Google Business Profile is configured
+// (NEXT_PUBLIC_GOOGLE_BUSINESS_URL). They are the real ones from the profile; keep them in step
+// with it if they ever change.
 const verifiedLocalData = SITE.googleBusiness
-  ? { geo: geoCoordinates, openingHoursSpecification: OPENING_HOURS_CH }
+  ? { openingHoursSpecification: OPENING_HOURS_CH }
   : {};
 
 // Emette SEMPRE nulla, e non e' una svista: e' la regola di Google, non una cautela nostra.
@@ -92,6 +89,30 @@ function aggregateReviewFields() {
   return {};
 }
 
+// The Winterthur business node (#business-ch), shared by the home graph and the city pages so
+// every {"@id": ".../#business-ch"} reference resolves inside the page that uses it.
+function businessChNode(locale: Locale) {
+  return {
+    "@type": "ProfessionalService",
+    "@id": `${SITE.url}/#business-ch`,
+    name: SITE.name,
+    url: SITE.url,
+    image: `${SITE.url}/og-image.png`,
+    telephone: SITE.phone,
+    email: SITE.email,
+    address: postalAddress,
+    hasMap: googleMapUrl,
+    ...verifiedLocalData,
+    areaServed: SERVICE_AREA_CH.map((name) => ({ "@type": "City", name })),
+    knowsLanguage: ["de", "it", "en"],
+    priceRange: "CHF 190-7400",
+    inLanguage: locale,
+    ...(googleBusinessSameAs.length ? { sameAs: googleBusinessSameAs } : {}),
+    ...aggregateReviewFields(),
+    parentOrganization: { "@id": `${SITE.url}/#organization` },
+  };
+}
+
 export function homeGraph(locale: Locale) {
   const homeUrl = abs(localizedHref(locale, "/"));
   // The Italian business entity (EUR, IT address) only belongs on the Italian pages; on /de and
@@ -106,6 +127,8 @@ export function homeGraph(locale: Locale) {
     telephone: SITE.phoneIt,
     email: SITE.email,
     address: postalAddressIt,
+    hasMap: googleItMapUrl,
+    sameAs: [googleItMapUrl],
     areaServed: { "@type": "Country", name: "Italy" },
     inLanguage: "it",
     parentOrganization: { "@id": `${SITE.url}/#organization` },
@@ -122,6 +145,12 @@ export function homeGraph(locale: Locale) {
         image: `${SITE.url}/og-image.png`,
         email: SITE.email,
         telephone: SITE.phone,
+        contactPoint: {
+          "@type": "ContactPoint",
+          telephone: SITE.phone,
+          contactType: "customer service",
+          availableLanguage: ["German", "Italian", "English"],
+        },
         address: postalAddress,
         location: [
           { "@id": `${SITE.url}/#business-ch` },
@@ -130,24 +159,7 @@ export function homeGraph(locale: Locale) {
         sameAs: organizationSameAs,
         founder: { "@type": "Person", name: SITE.founder },
       },
-      {
-        "@type": "ProfessionalService",
-        "@id": `${SITE.url}/#business-ch`,
-        name: SITE.name,
-        url: SITE.url,
-        image: `${SITE.url}/og-image.png`,
-        telephone: SITE.phone,
-        email: SITE.email,
-        address: postalAddress,
-        hasMap: googleMapUrl,
-        ...verifiedLocalData,
-        areaServed: { "@type": "Country", name: "Switzerland" },
-        priceRange: "CHF 190-7400",
-        inLanguage: locale,
-        ...(googleBusinessSameAs.length ? { sameAs: googleBusinessSameAs } : {}),
-        ...aggregateReviewFields(),
-        parentOrganization: { "@id": `${SITE.url}/#organization` },
-      },
+      businessChNode(locale),
       ...(includeIt ? [businessIt] : []),
       {
         "@type": "WebSite",
@@ -196,7 +208,7 @@ export function serviceGraph(slug: ServiceSlug, locale: Locale) {
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: abs(localizedHref(locale, "/")) },
-          { "@type": "ListItem", position: 2, name: SERVICES_LABEL[locale], item: abs(localizedHref(locale, "/prezzi")) },
+          { "@type": "ListItem", position: 2, name: pricingPageName(locale), item: abs(localizedHref(locale, "/prezzi")) },
           { "@type": "ListItem", position: 3, name: s.title, item: url },
         ],
       },
@@ -204,35 +216,23 @@ export function serviceGraph(slug: ServiceSlug, locale: Locale) {
   };
 }
 
-// Structured data for a local-SEO area page (/webdesign/[city]): a ProfessionalService whose
-// areaServed is the city/country, so Google connects the page to local intent.
+// Structured data for a local-SEO area page (/webdesign/[city]): a WebPage that is "about" the
+// one Winterthur business (#business-ch). The business node is emitted here too, so the
+// reference resolves inside the page; there is no second business with another name.
 export function localAreaGraph(slug: CitySlug, locale: Locale) {
   const area = LOCAL_AREAS[slug];
   const url = abs(localizedHref(locale, `/webdesign/${slug}`));
-  const areaServed =
-    area.areaServedType === "Country"
-      ? { "@type": "Country", name: area.areaServedName }
-      : { "@type": "City", name: area.areaServedName };
   return {
     "@context": "https://schema.org",
     "@graph": [
       { "@type": "Organization", "@id": `${SITE.url}/#organization`, name: SITE.name, url: SITE.url, logo: `${SITE.url}/logo-icon.png` },
+      businessChNode(locale),
       {
-        "@type": "ProfessionalService",
-        "@id": `${url}#business`,
-        name: `${SITE.name} — ${area.areaServedName}`,
+        "@type": "WebPage",
+        "@id": `${url}#webpage`,
         url,
-        image: `${SITE.url}/og-image.png`,
-        telephone: SITE.phone,
-        email: SITE.email,
-        address: postalAddress,
-        // Same Winterthur address as #business-ch, so the same map.
-        hasMap: googleMapUrl,
-        areaServed,
-        priceRange: "CHF 190-7400",
         inLanguage: locale,
-        parentOrganization: { "@id": `${SITE.url}/#organization` },
-        founder: { "@type": "Person", name: SITE.founder },
+        about: { "@id": `${SITE.url}/#business-ch` },
       },
       {
         "@type": "BreadcrumbList",
