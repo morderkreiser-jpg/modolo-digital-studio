@@ -42,7 +42,7 @@ import { FAQS, LEGAL_META, SERVICE_META } from "@/lib/site-data";
 type Tri = Record<Locale, string>;
 
 // Date of the last edit of the transcribed copy; a second edit on the same day adds ".2", ".3"…
-const KNOWLEDGE_DATE = "2026-11-17";
+const KNOWLEDGE_DATE = "2026-12-12";
 
 /** One text per site locale, built by the same function (adding a locale is a compile error here). */
 function perLocale(build: (locale: Locale) => string): Tri {
@@ -124,6 +124,10 @@ export const THIRD_PERSON: Record<Locale, ReadonlyArray<readonly [from: string, 
     ],
     ["You always deal with me, never a call centre", "You always deal with Francesco directly, never a call centre"],
     ["and I give you the amount in the offer", "and Francesco gives you the amount in the offer"],
+    [
+      "Instagram and Facebook, run by me: 8 posts a month, replies to comments within 48 hours and a written report every month. I shoot the photos and videos myself at your place, once a quarter.",
+      "Instagram and Facebook, run by Francesco: 8 posts a month, replies to comments within 48 hours and a written report every month. Francesco shoots the photos and videos himself at your place, once a quarter.",
+    ],
   ],
   de: [
     ["Ich komme vorbei", "Francesco kommt vorbei"],
@@ -138,6 +142,10 @@ export const THIRD_PERSON: Record<Locale, ReadonlyArray<readonly [from: string, 
     ],
     ["Du hast immer mit mir zu tun, nie mit einem Callcenter", "Du hast immer direkt mit Francesco zu tun, nie mit einem Callcenter"],
     ["den Betrag nenne ich dir in der Offerte", "den Betrag nennt dir Francesco in der Offerte"],
+    [
+      "Instagram und Facebook, betreut von mir: 8 Beiträge im Monat, Antworten auf Kommentare innert 48 Stunden und jeden Monat ein schriftlicher Bericht. Fotos und Videos mache ich selber bei dir, einmal im Quartal.",
+      "Instagram und Facebook, betreut von Francesco: 8 Beiträge im Monat, Antworten auf Kommentare innert 48 Stunden und jeden Monat ein schriftlicher Bericht. Fotos und Videos macht Francesco selber bei dir, einmal im Quartal.",
+    ],
   ],
   it: [
     ["Vengo io da te", "Francesco viene da te"],
@@ -154,6 +162,10 @@ export const THIRD_PERSON: Record<Locale, ReadonlyArray<readonly [from: string, 
     ["Tratti sempre con me, mai con un call center", "Tratti sempre direttamente con Francesco, mai con un call center"],
     ["ti restituisco l'acconto", "Francesco ti restituisce l'acconto"],
     ["che ti indico nell'offerta", "che Francesco ti indica nell'offerta"],
+    [
+      "Instagram e Facebook, seguiti da me: 8 post al mese, rispondo ai commenti entro 48 ore e ogni mese ti mando un report scritto. Le foto e i video li faccio io, da te, una volta ogni tre mesi.",
+      "Instagram e Facebook, seguiti da Francesco: 8 post al mese, risponde ai commenti entro 48 ore e ogni mese ti manda un report scritto. Le foto e i video li fa lui, da te, una volta ogni tre mesi.",
+    ],
   ],
 };
 
@@ -355,9 +367,9 @@ const SERVICE_DETAILS: Record<ServiceSlug, Tri> = {
     it: "design del logo e identità visiva completa; palette colori e sistema tipografico; template Canva brandizzati per l'uso quotidiano; linee guida del brand per la massima coerenza; kit visivo per i social media; biglietti da visita, flyer e listini; file pronti per la stampa, da mandare in tipografia.",
   },
   content: {
-    en: "Francesco shoots the photos himself; the social media side he runs together with Project Visibility. Includes professional photo shoots; social media management (with Project Visibility); content planning and an editorial calendar; visual storytelling for your brand; images optimised for web and social; consistent, on-brand content. Made for your business, not bought from a stock library.",
-    de: "Die Fotos macht Francesco selber; die Social-Media-Betreuung führt er zusammen mit Project Visibility. Enthalten: professionelle Fotoshootings; Social-Media-Betreuung (mit Project Visibility); Content-Planung und Redaktionskalender; visuelles Storytelling für deine Marke; optimierte Bilder für Web und Social; konsistenter, markengerechter Content. Für deinen Betrieb gemacht, nicht aus einer Bilddatenbank gekauft.",
-    it: "le foto le fa Francesco; la parte social la segue insieme a Project Visibility. Comprende shooting fotografici professionali; gestione social media (con Project Visibility); pianificazione contenuti e calendario editoriale; visual storytelling per il tuo brand; immagini ottimizzate per web e social; contenuti coerenti e in linea con il brand. Fatti per la tua attività, non comprati da una banca di immagini.",
+    en: "Francesco shoots the photos himself and can run Instagram and Facebook for you. Includes professional photo shoots; social media management (Instagram and Facebook, 8 posts a month, replies to comments within 48 hours, a written report every month, photos and videos shot by Francesco on site once a quarter; ads not included, 3 months minimum; the price is in Packages and prices); content planning and an editorial calendar; visual storytelling for your brand; images optimised for web and social; consistent, on-brand content. Made for your business, not bought from a stock library.",
+    de: "Die Fotos macht Francesco selber und betreut auf Wunsch auch Instagram und Facebook. Enthalten: professionelle Fotoshootings; Social-Media-Betreuung (Instagram und Facebook, 8 Beiträge im Monat, Antworten auf Kommentare innert 48 Stunden, jeden Monat ein schriftlicher Bericht, Fotos und Videos macht Francesco selber vor Ort, einmal im Quartal; ohne Werbeanzeigen, mindestens 3 Monate; der Preis steht unter Pakete und Preise); Content-Planung und Redaktionskalender; visuelles Storytelling für deine Marke; optimierte Bilder für Web und Social; konsistenter, markengerechter Content. Für deinen Betrieb gemacht, nicht aus einer Bilddatenbank gekauft.",
+    it: "le foto le fa Francesco e, se vuoi, segue lui anche Instagram e Facebook. Comprende shooting fotografici professionali; gestione social (Instagram e Facebook, 8 post al mese, risposta ai commenti entro 48 ore, un report scritto ogni mese, foto e video fatti da Francesco sul posto, una volta ogni tre mesi; inserzioni escluse, minimo 3 mesi; il prezzo è in Pacchetti e prezzi); pianificazione contenuti e calendario editoriale; visual storytelling per il tuo brand; immagini ottimizzate per web e social; contenuti coerenti e in linea con il brand. Fatti per la tua attività, non comprati da una banca di immagini.",
   },
   ads: {
     en: "Google Ads and Meta campaign setup; creatives: graphics, flyers, short video, ad copy; a landing page built for the campaign; audiences and areas defined with you; conversion tracking, so you see what came back; you set the budget, and it always stays on your own account; a short monthly report in plain words: spend, enquiries, cost per enquiry. Fixed price per project; advertising is not on the price list.",

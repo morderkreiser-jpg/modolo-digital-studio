@@ -198,10 +198,10 @@ const content: Record<Slug, Record<Lang, Service>> = {
     en: {
       title: "Content & Visual",
       intro:
-        "Great content makes your brand come alive. I shoot the photos myself; the social media side I run together with Project Visibility. Visuals and stories that engage your audience, made for your business and not bought from a stock library.",
+        "Great content makes your brand come alive. I shoot the photos myself, and I can run Instagram and Facebook for you too. Visuals and stories that engage your audience, made for your business and not bought from a stock library.",
       includes: [
         "Professional photo shoots",
-        "Social media management (with Project Visibility)",
+        "Social media management: Instagram and Facebook, 8 posts a month",
         "Content planning and editorial calendar",
         "Visual storytelling for your brand",
         "Optimised images for web and social",
@@ -216,10 +216,10 @@ const content: Record<Slug, Record<Lang, Service>> = {
     de: {
       title: "Fotos & Social Media",
       intro:
-        "Guter Content erweckt deine Marke zum Leben. Die Fotos mache ich selber; die Social-Media-Betreuung führe ich zusammen mit Project Visibility. Visuals und Geschichten für deinen Betrieb, nicht aus einer Bilddatenbank gekauft.",
+        "Guter Content erweckt deine Marke zum Leben. Die Fotos mache ich selber, und auf Wunsch betreue ich auch deinen Auftritt auf Instagram und Facebook. Visuals und Geschichten für deinen Betrieb, nicht aus einer Bilddatenbank gekauft.",
       includes: [
         "Professionelle Fotoshootings",
-        "Social-Media-Betreuung (mit Project Visibility)",
+        "Social-Media-Betreuung: Instagram und Facebook, 8 Beiträge im Monat",
         "Content-Planung und Redaktionskalender",
         "Visuelles Storytelling für deine Marke",
         "Optimierte Bilder für Web und Social",
@@ -234,10 +234,10 @@ const content: Record<Slug, Record<Lang, Service>> = {
     it: {
       title: "Foto e social media",
       intro:
-        "I buoni contenuti danno vita al tuo brand. Le foto le faccio io; la parte social la seguo insieme a Project Visibility. Visual e storie fatte per la tua attività, non comprate da una banca di immagini.",
+        "I buoni contenuti danno vita al tuo brand. Le foto le faccio io e, se vuoi, seguo io anche Instagram e Facebook. Visual e storie fatte per la tua attività, non comprate da una banca di immagini.",
       includes: [
         "Shooting fotografici professionali",
-        "Gestione social media (con Project Visibility)",
+        "Gestione social: Instagram e Facebook, 8 post al mese",
         "Pianificazione contenuti e calendario editoriale",
         "Visual storytelling per il tuo brand",
         "Immagini ottimizzate per web e social",

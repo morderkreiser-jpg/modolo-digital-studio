@@ -70,7 +70,7 @@ export const SERVICE_META: Record<Locale, Record<ServiceSlug, { title: string; d
     content: {
       title: "Content & Visual",
       description:
-        "Photos I shoot myself, plus social media run together with Project Visibility. Content made for your business, not bought from a stock library.",
+        "Photos I shoot myself, and Instagram and Facebook run by me. Content made for your business, not bought from a stock library.",
     },
     ads: {
       title: "Advertising",
@@ -97,7 +97,7 @@ export const SERVICE_META: Record<Locale, Record<ServiceSlug, { title: string; d
     content: {
       title: "Fotos & Social Media",
       description:
-        "Fotos, die ich selber mache, und Social-Media-Betreuung zusammen mit Project Visibility. Inhalte für deinen Betrieb, nicht aus einer Bilddatenbank.",
+        "Fotos, die ich selber mache, und Instagram und Facebook, von mir betreut. Inhalte für deinen Betrieb, nicht aus einer Bilddatenbank.",
     },
     ads: {
       title: "Werbung",
@@ -124,7 +124,7 @@ export const SERVICE_META: Record<Locale, Record<ServiceSlug, { title: string; d
     content: {
       title: "Foto e social media",
       description:
-        "Foto che faccio io e gestione social insieme a Project Visibility. Contenuti fatti per la tua attività, non comprati da una banca di immagini.",
+        "Foto che faccio io, e Instagram e Facebook seguiti da me. Contenuti fatti per la tua attività, non comprati da una banca di immagini.",
     },
     ads: {
       title: "Pubblicità",
