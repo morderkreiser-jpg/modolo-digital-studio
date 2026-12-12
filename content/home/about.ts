@@ -25,7 +25,7 @@ export const ABOUT: Record<Locale, AboutCopy> = {
     kicker: "05",
     label: "Who's behind it",
     heading1: "Not an agency. ",
-    headingAccent: "And not a one-man show.",
+    headingAccent: "No call centre.",
     p1: "Your point of contact is always me, Francesco: I take on just a few projects at a time and see each one through personally, from the first message to the day you go live. I shoot the photos and videos myself too, at your place. So you talk directly to the person who does the work.",
     cta: "Get a fixed-price offer",
     founder: {
@@ -40,7 +40,7 @@ export const ABOUT: Record<Locale, AboutCopy> = {
     kicker: "05",
     label: "Wer dahintersteckt",
     heading1: "Keine Agentur. ",
-    headingAccent: "Und trotzdem nicht allein.",
+    headingAccent: "Kein Callcenter.",
     p1: "Deine feste Ansprechperson bin immer ich, Francesco: Ich nehme nur wenige Projekte auf einmal an und betreue jedes einzeln, von der ersten Nachricht bis zum Tag, an dem du online gehst. Auch die Fotos und Videos mache ich selber, bei dir vor Ort. So redest du direkt mit dem, der die Arbeit macht.",
     cta: "Offerte zum Festpreis anfordern",
     founder: {
@@ -55,7 +55,7 @@ export const ABOUT: Record<Locale, AboutCopy> = {
     kicker: "05",
     label: "Chi c'è dietro",
     heading1: "Non un'agenzia. ",
-    headingAccent: "E nemmeno da solo.",
+    headingAccent: "Niente call center.",
     p1: "Il tuo referente sono sempre io, Francesco: prendo pochi progetti alla volta e li seguo uno per uno, dal primo messaggio al giorno in cui vai online. Anche le foto e i video li faccio io, da te. Così parli direttamente con chi fa il lavoro.",
     cta: "Chiedi un'offerta a prezzo fisso",
     founder: {
