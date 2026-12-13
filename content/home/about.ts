@@ -41,7 +41,7 @@ export const ABOUT: Record<Locale, AboutCopy> = {
     label: "Wer dahintersteckt",
     heading1: "Keine Agentur. ",
     headingAccent: "Kein Callcenter.",
-    p1: "Deine feste Ansprechperson bin immer ich, Francesco: Ich nehme nur wenige Projekte auf einmal an und betreue jedes einzeln, von der ersten Nachricht bis zum Tag, an dem du online gehst. Auch die Fotos und Videos mache ich selber, bei dir vor Ort. So redest du direkt mit dem, der die Arbeit macht.",
+    p1: "Deine Ansprechperson bin immer ich, Francesco: Ich nehme nur wenige Projekte gleichzeitig an und betreue jedes persönlich, von der ersten Nachricht, bis deine Website online ist. Auch die Fotos und Videos mache ich selber, bei dir vor Ort. So redest du direkt mit dem, der die Arbeit macht.",
     cta: "Offerte zum Festpreis anfordern",
     founder: {
       eyebrow: "Der Gründer",

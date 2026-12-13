@@ -207,7 +207,7 @@ const content: Record<Slug, Record<Lang, Service>> = {
       intro:
         "I shoot the photos for your business myself instead of buying them from a stock library. If you like, I can run your Instagram and Facebook too.",
       includes: [
-        "Professional photo shoots",
+        "Photo shoots",
         "Optimised images for web and social",
         "Social media management: Instagram and Facebook, 8 posts a month",
         "Replies to comments within 48 hours",
@@ -225,7 +225,7 @@ const content: Record<Slug, Record<Lang, Service>> = {
       intro:
         "Die Fotos für deinen Betrieb mache ich selber, statt sie aus einer Bilddatenbank zu kaufen. Auf Wunsch betreue ich auch deinen Auftritt auf Instagram und Facebook.",
       includes: [
-        "Professionelle Fotoshootings",
+        "Fotoshootings",
         "Optimierte Bilder für Web und Social",
         "Social-Media-Betreuung: Instagram und Facebook, 8 Beiträge im Monat",
         "Antworten auf Kommentare innert 48 Stunden",
@@ -243,7 +243,7 @@ const content: Record<Slug, Record<Lang, Service>> = {
       intro:
         "Le foto per la tua attività le faccio io, invece di comprarle da una banca di immagini. Se vuoi, seguo io anche i tuoi profili su Instagram e Facebook.",
       includes: [
-        "Shooting fotografici professionali",
+        "Shooting fotografici",
         "Immagini ottimizzate per web e social",
         "Gestione social: Instagram e Facebook, 8 post al mese",
         "Risposte ai commenti entro 48 ore",
