@@ -3,8 +3,8 @@ import { SITE } from "@/lib/site";
 
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: { userAgent: "*", allow: "/" },
+    // Technical routes and the redirects behind the printed review QR codes. /preview has noindex already.
+    rules: { userAgent: "*", allow: "/", disallow: ["/api/", "/bewertung", "/recensione"] },
     sitemap: `${SITE.url}/sitemap.xml`,
-    host: new URL(SITE.url).host,
   };
 }

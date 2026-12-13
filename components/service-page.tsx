@@ -71,6 +71,13 @@ const ui: Record<
   },
 };
 
+// Short line after the intro of the "web" page, with the link to the Winterthur page.
+const WEB_LOCAL: Record<Lang, { pre: string; link: string; post: string }> = {
+  de: { pre: "Ich arbeite von ", link: "Winterthur", post: " aus." },
+  it: { pre: "Lavoro da ", link: "Winterthur", post: "." },
+  en: { pre: "I work from ", link: "Winterthur", post: "." },
+};
+
 type Service = {
   title: string;
   intro: string;
@@ -198,55 +205,55 @@ const content: Record<Slug, Record<Lang, Service>> = {
     en: {
       title: "Content & Visual",
       intro:
-        "Great content makes your brand come alive. I shoot the photos myself; the social media side I run together with Project Visibility. Visuals and stories that engage your audience, made for your business and not bought from a stock library.",
+        "I shoot the photos for your business myself instead of buying them from a stock library. If you like, I can run your Instagram and Facebook too.",
       includes: [
-        "Professional photo shoots",
-        "Social media management (with Project Visibility)",
-        "Content planning and editorial calendar",
-        "Visual storytelling for your brand",
+        "Photo shoots",
         "Optimised images for web and social",
-        "Consistent, on-brand content",
+        "Social media management: Instagram and Facebook, 8 posts a month",
+        "Replies to comments within 48 hours",
+        "A written report every month",
+        "New photos and videos every quarter, shot on site",
       ],
       approach: [
-        { title: "Plan", desc: "I define the story to tell and the content that supports your goals." },
-        { title: "Produce", desc: "Professional shoots and assets, crafted with care." },
-        { title: "Publish", desc: "A consistent presence across your channels, managed for you." },
+        { title: "Plan", desc: "We talk about what you want to show: what you offer, your team or your premises." },
+        { title: "Produce", desc: "I come by and shoot the photos and videos myself." },
+        { title: "Publish", desc: "I post, reply to comments and send you a report every month." },
       ],
     },
     de: {
       title: "Fotos & Social Media",
       intro:
-        "Guter Content erweckt deine Marke zum Leben. Die Fotos mache ich selber; die Social-Media-Betreuung führe ich zusammen mit Project Visibility. Visuals und Geschichten für deinen Betrieb, nicht aus einer Bilddatenbank gekauft.",
+        "Die Fotos für deinen Betrieb mache ich selber, statt sie aus einer Bilddatenbank zu kaufen. Auf Wunsch betreue ich auch deinen Auftritt auf Instagram und Facebook.",
       includes: [
-        "Professionelle Fotoshootings",
-        "Social-Media-Betreuung (mit Project Visibility)",
-        "Content-Planung und Redaktionskalender",
-        "Visuelles Storytelling für deine Marke",
+        "Fotoshootings",
         "Optimierte Bilder für Web und Social",
-        "Konsistenter, markengerechter Content",
+        "Social-Media-Betreuung: Instagram und Facebook, 8 Beiträge im Monat",
+        "Antworten auf Kommentare innert 48 Stunden",
+        "Jeden Monat ein schriftlicher Bericht",
+        "Einmal im Quartal neue Fotos und Videos, bei dir vor Ort",
       ],
       approach: [
-        { title: "Planen", desc: "Ich definiere die Geschichte und den Content, der deine Ziele unterstützt." },
-        { title: "Produzieren", desc: "Professionelle Shootings und Assets, mit Sorgfalt erstellt." },
-        { title: "Veröffentlichen", desc: "Eine konsistente Präsenz auf deinen Kanälen, für dich betreut." },
+        { title: "Planen", desc: "Wir besprechen, was du zeigen willst: dein Angebot, dein Team oder deine Räume." },
+        { title: "Aufnehmen", desc: "Ich komme vorbei und mache die Fotos und Videos." },
+        { title: "Veröffentlichen", desc: "Ich poste, beantworte Kommentare und schicke dir monatlich einen Bericht." },
       ],
     },
     it: {
       title: "Foto e social media",
       intro:
-        "I buoni contenuti danno vita al tuo brand. Le foto le faccio io; la parte social la seguo insieme a Project Visibility. Visual e storie fatte per la tua attività, non comprate da una banca di immagini.",
+        "Le foto per la tua attività le faccio io, invece di comprarle da una banca di immagini. Se vuoi, seguo io anche i tuoi profili su Instagram e Facebook.",
       includes: [
-        "Shooting fotografici professionali",
-        "Gestione social media (con Project Visibility)",
-        "Pianificazione contenuti e calendario editoriale",
-        "Visual storytelling per il tuo brand",
+        "Shooting fotografici",
         "Immagini ottimizzate per web e social",
-        "Contenuti coerenti e in linea con il brand",
+        "Gestione social: Instagram e Facebook, 8 post al mese",
+        "Risposte ai commenti entro 48 ore",
+        "Ogni mese un report scritto",
+        "Ogni tre mesi foto e video nuovi, fatti sul posto",
       ],
       approach: [
-        { title: "Pianifico", desc: "Definisco con te la storia da raccontare e i contenuti che sostengono i tuoi obiettivi." },
-        { title: "Produco", desc: "Shooting e asset professionali, curati nel dettaglio." },
-        { title: "Pubblico", desc: "Una presenza costante sui tuoi canali, gestita per te." },
+        { title: "Pianifico", desc: "Parliamo di cosa vuoi mostrare: cosa offri, chi lavora con te o i tuoi spazi." },
+        { title: "Produco", desc: "Vengo io da te e faccio foto e video." },
+        { title: "Pubblico", desc: "Metto online i post, rispondo ai commenti e ogni mese ti mando un report." },
       ],
     },
   },
@@ -402,7 +409,19 @@ export default function ServicePage({ slug, lang }: { slug: Slug; lang: Lang }) 
           <span className="micro-caps tnum text-[#17130e]/70">{num} / {pad(SERVICE_SLUGS.length)}</span>
         </div>
         <h1 className="page-h1 display-space mt-5 text-[#17130e]">{s.title}</h1>
-        <p className="mt-7 max-w-3xl text-lg font-light leading-relaxed text-[#17130e]/65 md:text-xl">{s.intro}</p>
+        <p className="mt-7 max-w-3xl text-lg font-light leading-relaxed text-[#17130e]/65 md:text-xl">
+          {s.intro}
+          {slug === "web" && (
+            <>
+              {" "}
+              {WEB_LOCAL[lang].pre}
+              <Link href={localizedHref(lang, "/webdesign/winterthur")} className="underline decoration-[var(--gilt)]/50 underline-offset-4 transition-colors hover:text-[#17130e]">
+                {WEB_LOCAL[lang].link}
+              </Link>
+              {WEB_LOCAL[lang].post}
+            </>
+          )}
+        </p>
       </section>
 
       {/* INCLUDES */}

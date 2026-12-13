@@ -33,7 +33,7 @@ export const LOCAL_AREAS: Record<CitySlug, LocalArea> = {
     areaServedName: "Winterthur",
     navLabel: { de: "Winterthur", it: "Winterthur", en: "Winterthur" },
     metaTitle: {
-      de: "Webdesigner in Winterthur",
+      de: "Website erstellen lassen, Winterthur",
       it: "Web designer a Winterthur",
       en: "Web designer in Winterthur",
     },
@@ -52,7 +52,7 @@ export const LOCAL_AREAS: Record<CitySlug, LocalArea> = {
     },
     localTitle: { de: "Lokal, mit Gesicht", it: "Locale, con un volto", en: "Local, with a face" },
     localBody: {
-      de: "Lokal heisst: eine feste Ansprechperson statt Callcenter, und jemand, der Winterthur kennt. Vom ersten Schreiben bis zum Launch hast du es nur mit mir zu tun, und für Fotos komme ich bei dir vorbei.",
+      de: "Lokal heisst: eine feste Ansprechperson statt Callcenter, und jemand, der Winterthur kennt. Von der ersten Nachricht bis zum Launch hast du es nur mit mir zu tun, und für Fotos komme ich bei dir vorbei.",
       it: "Locale significa: una sola persona di riferimento invece di un call center, e qualcuno che conosce Winterthur. Dal primo messaggio al lancio tratti solo con me, e per le foto passo da te.",
       en: "Local means one fixed contact instead of a call centre, and someone who knows Winterthur. From the first message to launch you deal only with me, and for photos I come to you.",
     },
@@ -68,7 +68,7 @@ export const LOCAL_AREAS: Record<CitySlug, LocalArea> = {
     areaServedName: "Zürich",
     navLabel: { de: "Zürich", it: "Zurigo", en: "Zürich" },
     metaTitle: {
-      de: "Webdesigner für Zürich",
+      de: "Webdesign Zürich für kleine Betriebe",
       it: "Web designer per Zurigo",
       en: "Web designer for Zürich",
     },
@@ -103,7 +103,7 @@ export const LOCAL_AREAS: Record<CitySlug, LocalArea> = {
     areaServedName: "Switzerland",
     navLabel: { de: "Schweiz", it: "Svizzera", en: "Switzerland" },
     metaTitle: {
-      de: "Website erstellen lassen in der Schweiz",
+      de: "Website erstellen lassen, Schweiz",
       it: "Farsi fare un sito in Svizzera",
       en: "Get a website built in Switzerland",
     },

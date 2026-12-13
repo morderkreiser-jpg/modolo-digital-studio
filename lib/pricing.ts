@@ -21,6 +21,7 @@ export type PriceItem = {
   meta?: Tri; // delivery / unit line
   featured?: boolean; // highlight as the recommended tier
   from: boolean; // show the "from" word before the amount
+  recurring?: boolean; // price is per month (structured data adds referenceQuantity MON)
   price: Amount;
 };
 
@@ -106,7 +107,7 @@ export const PRICING_UI: Record<
     metaTitle: "Prezzi dei siti in CHF",
     currencyLabel: "Valuta",
     metaDescription:
-      "Prezzi fissi in CHF per profili Google, siti web, assistenza e branding. In più si pagano solo dominio e hosting, una volta all'anno. Web design da Winterthur.",
+      "Prezzi fissi in CHF per profili Google, siti, assistenza e branding. In più solo dominio e hosting, una volta all'anno. Web design da Winterthur.",
     heading1: "Servizi e ",
     headingAccent: "prezzi",
     subtitle: "Prezzi in {cur} · prezzi fissi, in più solo dominio e hosting all'anno · validi 2026",
@@ -369,6 +370,22 @@ export const BRANDING = {
       meta: { en: "half day", de: "halber Tag", it: "a mezza giornata" },
       from: false,
       price: { ch: 690, it: 350 },
+    },
+    {
+      name: { en: "Social media management", de: "Social-Media-Betreuung", it: "Gestione social" },
+      desc: {
+        en: "Instagram and Facebook, run by me: 8 posts a month, replies to comments within 48 hours and a written report every month. I shoot the photos and videos myself at your place, once a quarter.",
+        de: "Ich betreue dein Instagram und Facebook: 8 Beiträge im Monat, Antworten auf Kommentare innert 48 Stunden und jeden Monat ein schriftlicher Bericht. Fotos und Videos mache ich selber bei dir, einmal im Quartal.",
+        it: "Instagram e Facebook, seguiti da me: 8 post al mese, rispondo ai commenti entro 48 ore e ogni mese ti mando un report scritto. Le foto e i video li faccio io, da te, una volta ogni tre mesi.",
+      },
+      meta: {
+        en: "per month · 3 months minimum · ads not included",
+        de: "pro Monat · mindestens 3 Monate · ohne Werbeanzeigen",
+        it: "al mese · minimo 3 mesi · inserzioni escluse",
+      },
+      from: false,
+      recurring: true,
+      price: { ch: 590, it: 290 },
     },
     {
       name: { en: "Copywriting", de: "Copywriting", it: "Copywriting" },

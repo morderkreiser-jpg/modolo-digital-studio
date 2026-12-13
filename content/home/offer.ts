@@ -87,7 +87,7 @@ export const OFFER: Record<Locale, OfferCopy> = {
       },
     ],
     footnote: (p) =>
-      `Ausserdem: Online-Terminbuchung einrichten, ${p.booking}; das Abo des Buchungstools zahlst du direkt beim Anbieter. Signature, von Hand programmiert (Next.js) und mehrsprachig: ab ${p.signature}. Betreuung ab ${p.care} im Monat, nie Pflicht. Zahlung: die Hälfte beim Start, die Hälfte bei der Lieferung.`,
+      `Ausserdem: Online-Terminbuchung einrichten, ${p.booking}; das Abo des Buchungstools zahlst du direkt beim Anbieter. Signature, von Hand programmiert (Next.js) und mehrsprachig: ab ${p.signature}. Website-Betreuung ab ${p.care} im Monat, nie Pflicht. Social-Media-Betreuung: ${p.social} im Monat, mindestens 3 Monate, ohne Werbeanzeigen. Zahlung: die Hälfte beim Start, die Hälfte bei der Lieferung.`,
     allPrices: "Alle Preise und Details",
     newTab: "(öffnet in neuem Tab)",
     more: "Was dazugehört",
@@ -128,7 +128,7 @@ export const OFFER: Record<Locale, OfferCopy> = {
       },
     ],
     footnote: (p) =>
-      `Inoltre: prenotazione online configurata, ${p.booking}; l'abbonamento allo strumento lo paghi tu, direttamente al fornitore. Signature, programmato a mano (Next.js) e multilingue: da ${p.signature}. Assistenza da ${p.care} al mese, mai obbligatoria. Pagamento: metà all'inizio, metà alla consegna.`,
+      `Inoltre: prenotazione online configurata, ${p.booking}; l'abbonamento allo strumento lo paghi tu, direttamente al fornitore. Signature, programmato a mano (Next.js) e multilingue: da ${p.signature}. Assistenza da ${p.care} al mese, mai obbligatoria. Gestione social: ${p.social} al mese, minimo 3 mesi, inserzioni escluse. Pagamento: metà all'inizio, metà alla consegna.`,
     allPrices: "Tutti i prezzi e i dettagli",
     newTab: "(si apre in una nuova scheda)",
     more: "Cosa comprende",
@@ -169,7 +169,7 @@ export const OFFER: Record<Locale, OfferCopy> = {
       },
     ],
     footnote: (p) =>
-      `Also: online booking set up, ${p.booking}; you pay the booking tool's subscription directly to the provider. Signature, hand-coded (Next.js) and multilingual: from ${p.signature}. Care from ${p.care} a month, never required. Payment: half at the start, half on delivery.`,
+      `Also: online booking set up, ${p.booking}; you pay the booking tool's subscription directly to the provider. Signature, hand-coded (Next.js) and multilingual: from ${p.signature}. Care from ${p.care} a month, never required. Social media management: ${p.social} a month, 3 months minimum, ads not included. Payment: half at the start, half on delivery.`,
     allPrices: "All prices and details",
     newTab: "(opens in a new tab)",
     more: "What's included",

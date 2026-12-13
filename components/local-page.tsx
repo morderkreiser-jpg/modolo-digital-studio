@@ -17,6 +17,7 @@ const UI: Record<Locale, {
   back: string; nav: { pricing: string; portfolio: string; contact: string };
   cta: string; trust: (essential: string) => string; servicesLine: string; viewPricing: string; viewWork: string;
   otherAreas: string; closingText: string; whatsapp: string;
+  social: { pre: string; link: string; post: string };
 }> = {
   de: {
     back: "Zur Startseite",
@@ -29,6 +30,7 @@ const UI: Record<Locale, {
     otherAreas: "Auch tätig in",
     closingText: "Schreib mir zwei Zeilen zu deinem Betrieb. Ich sage dir, ob und wie ich helfen kann und was es kostet.",
     whatsapp: "WhatsApp",
+    social: { pre: "Auf Wunsch übernehme ich auch die ", link: "Social-Media-Betreuung", post: "." },
   },
   it: {
     back: "Torna alla home",
@@ -41,6 +43,7 @@ const UI: Record<Locale, {
     otherAreas: "Attivo anche a",
     closingText: "Scrivimi due righe sulla tua attività. Ti dico se e come posso aiutarti, e quanto costa.",
     whatsapp: "WhatsApp",
+    social: { pre: "Se vuoi, mi occupo anche della ", link: "gestione social", post: "." },
   },
   en: {
     back: "Back to home",
@@ -53,6 +56,7 @@ const UI: Record<Locale, {
     otherAreas: "Also serving",
     closingText: "Send me two lines about your business. I'll tell you whether and how I can help, and what it costs.",
     whatsapp: "WhatsApp",
+    social: { pre: "If you like, I also take care of ", link: "social media management", post: "." },
   },
 };
 
@@ -136,7 +140,18 @@ export default function LocalPage({ slug, lang }: { slug: CitySlug; lang: Locale
         <div className="rounded-[4px] bg-[var(--ink-panel)] p-8 md:p-12">
           <h2 className="display-space text-[#17130e]" style={{ fontSize: "clamp(1.6rem, 3.4vw, 2.75rem)" }}>{area.localTitle[lang]}</h2>
           <p className="mt-5 max-w-3xl text-lg font-light leading-relaxed text-[#17130e]/70">{withGermanTerms(area.localBody[lang], lang)}</p>
-          <p className="mt-8 max-w-2xl font-light leading-relaxed text-[#17130e]/60">{u.servicesLine}</p>
+          <p className="mt-8 max-w-2xl font-light leading-relaxed text-[#17130e]/60">{u.servicesLine}
+            {slug !== "schweiz" && (
+              <>
+                {" "}
+                {u.social.pre}
+                <Link href={localizedHref(lang, "/servizi/content")} className="underline decoration-[var(--gilt)]/50 underline-offset-4 transition-colors hover:text-[#17130e]">
+                  {u.social.link}
+                </Link>
+                {u.social.post}
+              </>
+            )}
+          </p>
           <div className="mt-6">
             <Link href={localizedHref(lang, "/prezzi")} className="group inline-flex items-center gap-2 text-sm tracking-wide text-[var(--gilt)] transition-colors hover:text-[var(--color-gold)]">
               {u.viewPricing}

@@ -25,7 +25,7 @@ export async function generateMetadata({
   if (!isLocale(lang) || !isServiceSlug(slug)) return {};
   const m = SERVICE_META[lang][slug];
   return pageMetadata(lang, {
-    title: m.title,
+    title: m.seoTitle,
     description: m.description,
     basePath: `/servizi/${slug}`,
   });

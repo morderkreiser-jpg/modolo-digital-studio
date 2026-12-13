@@ -6,24 +6,21 @@ import { LOCAL_CITIES } from "@/lib/local-seo";
 // Absolute URL for a locale-aware path. abs("/") -> SITE.url ; abs("/de") -> SITE.url + "/de".
 const abs = (path: string) => SITE.url + (path === "/" ? "" : path);
 
-type ChangeFrequency = NonNullable<MetadataRoute.Sitemap[number]["changeFrequency"]>;
-
-// Locale-agnostic base paths with their crawl hints.
-const PAGES: { path: string; changeFrequency: ChangeFrequency; priority: number }[] = [
-  { path: "/", changeFrequency: "monthly", priority: 1 },
-  { path: "/prezzi", changeFrequency: "monthly", priority: 0.9 },
-  ...SERVICE_SLUGS.map((slug) => ({
-    path: `/servizi/${slug}`,
-    changeFrequency: "monthly" as ChangeFrequency,
-    priority: 0.8,
-  })),
-  ...LOCAL_CITIES.map((city) => ({
-    path: `/webdesign/${city}`,
-    changeFrequency: "monthly" as ChangeFrequency,
-    priority: 0.7,
-  })),
-  { path: "/impressum", changeFrequency: "yearly", priority: 0.3 },
-  { path: "/privacy", changeFrequency: "yearly", priority: 0.3 },
+// Locale-agnostic base paths with the date their content last really changed (YYYY-MM-DD).
+// Fixed on purpose: a date that moves with every build tells Google nothing. Update a date only
+// when the content of that page changes; get it with `git log -1 --format=%cs -- <files>`:
+//   home      content/home/*, components/home/*, app/[lang]/page.tsx, HOME_META + FAQS in lib/site-data.ts
+//   prezzi    components/pricing-page.tsx, lib/pricing.ts
+//   servizi   components/service-page.tsx, SERVICE_META in lib/site-data.ts
+//   webdesign components/local-page.tsx, lib/local-seo.ts
+//   legal     components/legal-page.tsx, app/[lang]/impressum, app/[lang]/privacy
+const PAGES: { path: string; lastModified: string }[] = [
+  { path: "/", lastModified: "2026-12-12" },
+  { path: "/prezzi", lastModified: "2026-12-12" },
+  ...SERVICE_SLUGS.map((slug) => ({ path: `/servizi/${slug}`, lastModified: "2026-12-12" })),
+  ...LOCAL_CITIES.map((city) => ({ path: `/webdesign/${city}`, lastModified: "2026-12-12" })),
+  { path: "/impressum", lastModified: "2026-11-17" },
+  { path: "/privacy", lastModified: "2026-11-17" },
 ];
 
 function languagesFor(path: string) {
@@ -37,13 +34,10 @@ function languagesFor(path: string) {
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
   return PAGES.flatMap((p) =>
     LOCALES.map((locale) => ({
       url: abs(localizedHref(locale, p.path)),
-      lastModified: now,
-      changeFrequency: p.changeFrequency,
-      priority: p.priority,
+      lastModified: p.lastModified,
       alternates: { languages: languagesFor(p.path) },
     }))
   );

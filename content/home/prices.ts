@@ -1,6 +1,6 @@
 import type { Locale } from "@/lib/i18n";
 import { CURRENCY, type Region } from "@/lib/region";
-import { WEBSITES, CARE, HOURLY } from "@/lib/pricing";
+import { WEBSITES, CARE, BRANDING, HOURLY } from "@/lib/pricing";
 
 // Every price shown on the homepage, already formatted, built from lib/pricing.ts so the
 // homepage can never drift from /preise. Formatting is done by hand instead of Intl because
@@ -16,6 +16,7 @@ export type Prices = {
   business: string; // Website, bis 6 Seiten
   signature: string; // Website, massgeschneidert
   care: string; // Care · Light (per month)
+  social: string; // Social media management (per month)
   hourly: string;
 };
 
@@ -31,6 +32,8 @@ export function formatPrice(amount: number, region: Region, locale: Locale): str
 export function buildPrices(region: Region, locale: Locale): Prices {
   const it = WEBSITES.items;
   const f = (n: number) => formatPrice(n, region, locale);
+  const social = BRANDING.items.find((item) => item.recurring);
+  if (!social) throw new Error("lib/pricing.ts: the monthly item (recurring: true) is missing from BRANDING.items");
   return {
     start: f(it[0].price[region]),
     onSite: f(it[1].price[region]),
@@ -39,6 +42,7 @@ export function buildPrices(region: Region, locale: Locale): Prices {
     business: f(it[4].price[region]),
     signature: f(it[5].price[region]),
     care: f(CARE.plans[0].price[region]),
+    social: f(social.price[region]),
     hourly: f(HOURLY[region]),
   };
 }

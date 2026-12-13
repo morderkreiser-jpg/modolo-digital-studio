@@ -57,7 +57,12 @@ export default function SiteFooter({ lang }: { lang: Locale; marker?: string }) 
             <address className="mt-4 space-y-0.5 text-[15px] not-italic leading-relaxed text-[#17130e]/78">
               <span className="block">{person}</span>
               <span className="block">{address}</span>
-              <ByRegion ch={null} it={<span className="block">{t.regionItLine}</span>} />
+              {/* Italian pages: the San Vendemiano address for everyone, as on its Google profile (12.12.2026). */}
+              {lang === "it" ? (
+                <span className="block">{t.regionItLine}</span>
+              ) : (
+                <ByRegion ch={null} it={<span className="block">{t.regionItLine}</span>} />
+              )}
               <span className="block pt-1.5">
                 <a href={waHref(PREFILL[lang].footer, "ch")} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center tabular-nums transition-colors md:min-h-[32px] hover:text-[#17130e] hover:underline hover:underline-offset-4">
                   {whatsapp}

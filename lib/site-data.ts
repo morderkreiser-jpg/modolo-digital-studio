@@ -20,7 +20,7 @@ export const FAQS: Record<Locale, QA[]> = {
     { q: "Gehört mir die Website danach?",
       a: "Ja. Nach der Schlusszahlung gehören dir Domain, Dateien und Zugänge. Willst du eines Tages mit jemand anderem weiterarbeiten, nimmst du alles mit. Bei vielen Abo-Angeboten ist die Website weg, sobald du nicht mehr zahlst, mitsamt deinen Fotos und Texten." },
     { q: "Muss ich ein Abo abschliessen?",
-      a: "Nein, nicht bei mir. Betreuung kannst du dazunehmen, ab CHF 49 im Monat, Pflicht ist sie nie. Ohne Betreuung verrechne ich spätere Änderungen nach Aufwand, CHF 120 pro Stunde. Domain und Hosting kosten wie bei jeder Website etwas pro Jahr; den Betrag nenne ich dir in der Offerte." },
+      a: "Für die Website nein, nicht bei mir. Betreuung kannst du dazunehmen, ab CHF 49 im Monat, Pflicht ist sie nie. Ohne Betreuung verrechne ich spätere Änderungen nach Aufwand, CHF 120 pro Stunde. Domain und Hosting kosten wie bei jeder Website etwas pro Jahr; den Betrag nenne ich dir in der Offerte. Die Social-Media-Betreuung buchst du separat, für mindestens 3 Monate." },
     { q: "In welcher Sprache läuft das?",
       a: "Auf Deutsch, Italienisch oder Englisch, wie es dir lieber ist. Das meiste machen wir schriftlich, per WhatsApp und E-Mail, so hast du alles schwarz auf weiss. Wenn ich für Fotos vorbeikomme, sprechen wir Hochdeutsch oder Italienisch." },
   ],
@@ -34,7 +34,7 @@ export const FAQS: Record<Locale, QA[]> = {
     { q: "Il sito resta mio?",
       a: "Sì. Dopo il saldo dominio, file e accessi sono tuoi. Se un giorno vuoi lavorare con qualcun altro, ti porti via tutto. Con molti abbonamenti il sito sparisce il giorno in cui smetti di pagare, con dentro le tue foto e i tuoi testi." },
     { q: "Devo fare un abbonamento?",
-      a: "No, con me no. L'assistenza puoi aggiungerla, da CHF 49 al mese, ma non è mai obbligatoria. Senza assistenza le modifiche successive le conto a ore, CHF 120 l'ora. Dominio e hosting hanno un costo annuale, come per ogni sito: te lo indico nell'offerta." },
+      a: "Per il sito, con me no. L'assistenza puoi aggiungerla, da CHF 49 al mese, ma non è mai obbligatoria. Senza assistenza le modifiche successive le conto a ore, CHF 120 l'ora. Dominio e hosting hanno un costo annuale, come per ogni sito: te lo indico nell'offerta. La gestione social la prendi a parte, per almeno 3 mesi." },
     { q: "In che lingua lavoriamo?",
       a: "In italiano: è la mia lingua. Con i clienti svizzeri scrivo anche in tedesco, e in inglese se serve. Quasi tutto passa per iscritto, su WhatsApp e per e-mail, così hai tutto nero su bianco." },
   ],
@@ -48,93 +48,108 @@ export const FAQS: Record<Locale, QA[]> = {
     { q: "Do I own the website?",
       a: "Yes. After the final payment the domain, files and logins are yours. If you ever want to work with someone else, you take everything with you. With many subscription offers the website disappears the day you stop paying, along with your photos and texts." },
     { q: "Do I need a subscription?",
-      a: "Not with me. Care is optional, from CHF 49 a month. Without it, I bill later changes at CHF 120 per hour. Domain and hosting cost something every year, as with any website; I give you the amount in the offer." },
+      a: "Not for the website, not with me. Care is optional, from CHF 49 a month. Without it, I bill later changes at CHF 120 per hour. Domain and hosting cost something every year, as with any website; I give you the amount in the offer. Social media management is booked separately, for at least 3 months." },
     { q: "Which language do we work in?",
       a: "English, German or Italian, whichever you prefer. Most of it happens in writing, on WhatsApp and by e-mail, so you have everything in black and white. When I come by for photos, we speak German or Italian." },
   ],
 };
 
 // SEO title + description per service, per locale (for <title>/description and Service JSON-LD).
-export const SERVICE_META: Record<Locale, Record<ServiceSlug, { title: string; description: string }>> = {
+export const SERVICE_META: Record<Locale, Record<ServiceSlug, { title: string; seoTitle: string; description: string }>> = {
   en: {
     web: {
       title: "Web & Development",
+      seoTitle: "Website Design & Development",
       description:
-        "Fast, modern websites optimised for local SEO and Google Business. Web design and development for businesses across Switzerland.",
+        "Websites that load fast on a phone and show what a customer needs to know: offer, prices, opening hours, contact. With local SEO.",
     },
     brand: {
       title: "Brand & Identity",
+      seoTitle: "Logo & Brand Identity",
       description:
         "Memorable visual identities: logo design, colour and typography systems, brand guidelines, business cards and flyers ready for print.",
     },
     content: {
       title: "Content & Visual",
+      seoTitle: "Social Media Management & Photos",
       description:
-        "Photos I shoot myself, plus social media run together with Project Visibility. Content made for your business, not bought from a stock library.",
+        "I take the photos myself; I don't buy them from a stock library. I can also run your Instagram and Facebook for you.",
     },
     ads: {
       title: "Advertising",
+      seoTitle: "Google Ads & Meta Ads",
       description:
-        "Google Ads and Meta campaigns for local businesses: graphics, flyers, short video and a landing page built to convert. Fixed price, your budget stays on your account.",
+        "Google Ads and Meta campaigns for local businesses: graphics, flyers, short video and a landing page. Fixed price, your budget stays on your account.",
     },
     email: {
       title: "Email Marketing",
+      seoTitle: "Email Marketing & Newsletters",
       description:
-        "Newsletters and automated email campaigns that turn contacts into customers and grow your business.",
+        "Newsletter design and setup, automated campaigns, audience segments, mobile-friendly templates and tracking of the results.",
     },
   },
   de: {
     web: {
       title: "Web & Entwicklung",
+      seoTitle: "Website erstellen lassen",
       description:
-        "Schnelle, moderne Websites, optimiert für lokales SEO und Google Business. Webdesign und Entwicklung für Unternehmen in der ganzen Schweiz.",
+        "Websites, die auf dem Handy schnell laden und zeigen, was Kunden wissen müssen: Angebot, Preise, Öffnungszeiten, Kontakt. Mit lokalem SEO.",
     },
     brand: {
       title: "Marke & Identität",
+      seoTitle: "Logo & Markenidentität",
       description:
         "Einprägsame visuelle Identitäten: Logodesign, Farb- und Typografiesysteme, Markenrichtlinien, Visitenkarten und Flyer druckfertig.",
     },
     content: {
       title: "Fotos & Social Media",
+      seoTitle: "Social-Media-Betreuung & Fotos",
       description:
-        "Fotos, die ich selber mache, und Social-Media-Betreuung zusammen mit Project Visibility. Inhalte für deinen Betrieb, nicht aus einer Bilddatenbank.",
+        "Fotos mache ich selber, aus der Bilddatenbank kaufe ich keine. Instagram und Facebook betreue ich für dich.",
     },
     ads: {
       title: "Werbung",
+      seoTitle: "Google Ads & Meta-Werbung",
       description:
-        "Kampagnen bei Google Ads und Meta für lokale Betriebe: Sujets, Flyer, kurzes Video und eine Landingpage, die wirkt. Fixpreis, dein Budget bleibt auf deinem Konto.",
+        "Kampagnen bei Google Ads und Meta für lokale Betriebe: Sujets, Flyer, kurzes Video und Landingpage. Fixpreis, dein Budget bleibt auf deinem Konto.",
     },
     email: {
       title: "E-Mail-Marketing",
+      seoTitle: "E-Mail-Marketing & Newsletter",
       description:
-        "Newsletter und automatisierte E-Mail-Kampagnen, die Kontakte in Kunden verwandeln und dein Geschäft wachsen lassen.",
+        "Ich gestalte deinen Newsletter und richte ihn ein: automatische Kampagnen, Segmente nach Zielgruppe, Vorlagen fürs Handy und Auswertung.",
     },
   },
   it: {
     web: {
       title: "Web & Sviluppo",
+      seoTitle: "Realizzazione siti web",
       description:
-        "Siti web veloci e moderni, ottimizzati per la SEO locale e Google Business. Web design e sviluppo per aziende in tutta la Svizzera.",
+        "Siti che si aprono veloci sul telefono e mostrano quello che il cliente deve sapere: offerta, prezzi, orari, contatti. Con la SEO locale.",
     },
     brand: {
       title: "Brand & Identità",
+      seoTitle: "Logo e identità del brand",
       description:
         "Identità visive memorabili: design del logo, sistemi di colore e tipografia, linee guida del brand, biglietti da visita e flyer pronti per la stampa.",
     },
     content: {
       title: "Foto e social media",
+      seoTitle: "Gestione social e foto",
       description:
-        "Foto che faccio io e gestione social insieme a Project Visibility. Contenuti fatti per la tua attività, non comprati da una banca di immagini.",
+        "Le foto le faccio io, non le compro da una banca di immagini. Instagram e Facebook li seguo io per te.",
     },
     ads: {
       title: "Pubblicità",
+      seoTitle: "Google Ads e pubblicità Meta",
       description:
-        "Campagne Google Ads e Meta per attività locali: grafiche, flyer, video brevi e una landing page fatta per convertire. Prezzo fisso, il budget resta sul tuo account.",
+        "Campagne Google Ads e Meta per attività locali: grafiche, flyer, video brevi e landing page. Prezzo fisso, il budget resta sul tuo account.",
     },
     email: {
       title: "E-mail marketing",
+      seoTitle: "E-mail marketing e newsletter",
       description:
-        "Newsletter e campagne email automatizzate che trasformano i contatti in clienti e fanno crescere il tuo business.",
+        "Newsletter progettate e configurate, campagne automatizzate, segmentazione del pubblico, template per mobile e monitoraggio dei risultati.",
     },
   },
 };
@@ -151,7 +166,7 @@ export const HOME_META: Record<Locale, { title: string; description: string }> =
   it: {
     title: "Web designer a Winterthur e Zurigo, in italiano | Modolo",
     description:
-      "Sistemo i profili Google e creo siti per attività a Winterthur e Zurigo. Si parla italiano. Prezzo fisso, per iscritto prima di iniziare. Tratti solo con me.",
+      "Sistemo i profili Google e creo siti per attività a Winterthur e Zurigo, in italiano. Prezzo fisso, per iscritto prima di iniziare. Tratti solo con me.",
   },
   en: {
     title: "Web Design Winterthur & Zürich – from CHF 1’690 | Modolo",
