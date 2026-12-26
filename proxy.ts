@@ -138,7 +138,10 @@ export const config = {
   // Run on everything except Next internals, API routes, the two printed-QR review redirects,
   // the numbered review cards under /c/ ("c/" with the slash, so /contact is not excluded)
   // (route handlers with no locale dimension: the proxy would rewrite them into the /en tree and
-  // 404 the card that was just scanned), and files with an extension
-  // (/_next/*, /sitemap.xml, /robots.txt, /og-image.png, /favicon.ico, ...).
-  matcher: ["/((?!_next|api|bewertung|recensione|c/|.*\\..*).*)"],
+  // 404 the card that was just scanned), the 3D studio at /3d and /3d/... ("3d/|3d$": exactly that
+  // segment, so /3dx and /3d-anything stay ordinary site URLs; it is a prebuilt static bundle in
+  // public/3d that picks its own language from ?l=, so a locale redirect or rewrite would break it,
+  // and the locale and region cookies would be set by a page that never reads them), and files
+  // with an extension (/_next/*, /sitemap.xml, /robots.txt, /og-image.png, /favicon.ico, ...).
+  matcher: ["/((?!_next|api|bewertung|recensione|c/|3d/|3d$|.*\\..*).*)"],
 };

@@ -1,0 +1,283 @@
+Modolo Digital Studio · Atelier · Licenze, autori e fonti
+https://www.modolodigitalstudio.ch/3d
+
+Lo studio 3D è costruito al computer e non mostra i locali veri di Modolo Digital Studio.
+Das 3D-Studio ist am Computer gebaut und zeigt nicht die echten Räume von Modolo Digital Studio.
+The 3D studio is built on a computer and does not show the real rooms of Modolo Digital Studio.
+
+Fonti e licenze di quello che la pagina usa · Quellen und Lizenzen · Sources and licences
+
+== Modelli 3D e materiali / 3D-Modelle und Materialien / 3D models and materials
+Poly Haven, licenza CC0 1.0. Il credito non è obbligatorio, lo mettiamo lo stesso.
+Poly Haven, Lizenz CC0 1.0. Eine Namensnennung ist nicht verlangt, sie steht trotzdem hier.
+Poly Haven, CC0 1.0 licence. Credit is not required, we give it anyway.
+- Sofa 02 · Kirill Sannikov · https://polyhaven.com/a/sofa_02
+- Modern Arm Chair 01 · Vibrant Nordic · https://polyhaven.com/a/modern_arm_chair_01
+- Modern Coffee Table 01 · Amin · https://polyhaven.com/a/modern_coffee_table_01
+- Ottoman 01 · Caspian Fortune · https://polyhaven.com/a/Ottoman_01
+- Side Table 01 · James Ray Cock · https://polyhaven.com/a/side_table_01
+- Modern Wooden Cabinet · Patrik Pangerl · https://polyhaven.com/a/modern_wooden_cabinet
+- Wooden Display Shelves 01 · James Ray Cock · https://polyhaven.com/a/wooden_display_shelves_01
+- Modern Ceiling Lamp 01 · James Ray Cock · https://polyhaven.com/a/modern_ceiling_lamp_01
+- Standing Chalkboard 01 · ParzivalCG · https://polyhaven.com/a/standing_chalkboard_01
+- Tea Set 01 · James Ray Cock, Rico Cilliers, Jurita Burger · https://polyhaven.com/a/tea_set_01
+- Brass Vase 03 · Rico Cilliers · https://polyhaven.com/a/brass_vase_03
+- Ceramic Vase 01 · James Ray Cock · https://polyhaven.com/a/ceramic_vase_01
+- Ceramic Vase 04 · James Ray Cock · https://polyhaven.com/a/ceramic_vase_04
+- Potted Plant 02 · Rico Cilliers · https://polyhaven.com/a/potted_plant_02
+- Potted Plant 04 · James Ray Cock · https://polyhaven.com/a/potted_plant_04
+- Metal Office Desk · Ulan Cabanilla · https://polyhaven.com/a/metal_office_desk
+- Wood Floor · Dimitrios Savva · https://polyhaven.com/a/wood_floor
+- Brown Leather · Rob Tuytel · https://polyhaven.com/a/brown_leather
+- Brown Photostudio 02 · Sergej Majboroda · https://polyhaven.com/a/brown_photostudio_02
+- Studio Small 09 · Sergej Majboroda · https://polyhaven.com/a/studio_small_09
+
+== Veduta dalla vetrata / Blick aus dem Fenster / View from the window
+Panorama Winterthur di Nicola Dutoit (© nicoladutoit.ch), 26 maggio 2023, licenza CC BY-SA 4.0. Ridotto, proiettato in forma cilindrica, con luce e inquadratura adattate. La veduta adattata mantiene la licenza CC BY-SA 4.0. È la vista dal Goldenberg, non quella dalla sede.
+Panorama Winterthur von Nicola Dutoit (© nicoladutoit.ch), 26. Mai 2023, Lizenz CC BY-SA 4.0. Verkleinert, zylindrisch projiziert, in Licht und Ausschnitt angepasst. Die angepasste Ansicht steht ebenfalls unter CC BY-SA 4.0. Es ist die Aussicht vom Goldenberg, nicht die vom Studio.
+Panorama Winterthur by Nicola Dutoit (© nicoladutoit.ch), 26 May 2023, CC BY-SA 4.0 licence. Reduced in size, cylindrical projection, light and framing adapted. The adapted view keeps the CC BY-SA 4.0 licence. It is the view from the Goldenberg, not from the studio.
+- Panorama Winterthur · Nicola Dutoit · https://commons.wikimedia.org/wiki/File:Panorama_Winterthur.jpg
+- CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+Pubblicazione: la veduta adattata è anche ricompressa in JPEG. Autore: Nicola Dutoit (Nicola.dutoit su Wikimedia Commons).
+
+== Attrezzatura sulla scrivania / Ausrüstung auf dem Schreibtisch / Gear on the desk
+Fotocamera, obiettivi, batterie, schede di memoria, portatile, telefono, microfoni e luce sono disegnati a codice. I nomi dei prodotti sono dei produttori.
+Kamera, Objektive, Akkus, Speicherkarten, Laptop, Handy, Mikrofone und Leuchte sind im Code gezeichnet. Die Produktnamen gehören den Herstellern.
+Camera, lenses, batteries, memory cards, laptop, phone, microphones and light are drawn in code. The product names belong to their makers.
+
+== Figura / Figur / Figure
+La figura che cammina nello studio è un modello generico fatto con MakeHuman (licenza CC0 1.0). Non è il ritratto di Francesco.
+Die Figur, die durchs Studio geht, ist ein generisches Modell aus MakeHuman (Lizenz CC0 1.0). Sie ist kein Abbild von Francesco.
+The figure walking through the studio is a generic model made with MakeHuman (CC0 1.0 licence). It is not a likeness of Francesco.
+- MakeHuman · MakeHuman Community, CC0 1.0 · https://makehumancommunity.org
+
+== Film della prima schermata / Film auf der Startseite / Film on the start screen
+Riprese di Artem Podrez, Coverr, PNW Production e PureRaw: Camera & Film Grain, tramite Pexels (licenza Pexels). Le persone riprese non hanno alcun legame con Modolo Digital Studio. I siti sugli schermi sono veri: bjstudiodebelleza.ch per una cliente, zurikey.ch come progetto proprio.
+Aufnahmen von Artem Podrez, Coverr, PNW Production und PureRaw: Camera & Film Grain, über Pexels (Pexels-Lizenz). Die gezeigten Personen haben keinen Bezug zu Modolo Digital Studio. Die Websites auf den Bildschirmen sind echt: bjstudiodebelleza.ch für eine Kundin, zurikey.ch als eigenes Projekt.
+Footage by Artem Podrez, Coverr, PNW Production and PureRaw: Camera & Film Grain, via Pexels (Pexels licence). The people shown have no connection to Modolo Digital Studio. The websites on the screens are real: bjstudiodebelleza.ch for a client, zurikey.ch as my own project.
+- Pexels · https://pexels.com/license
+Pagine delle riprese: https://www.pexels.com/video/6279145/ · 6279146 · 854136 · 6279154 · 9218101 · 8774518 · 6279143 · 6279147
+
+== Caratteri e software / Schriften und Software / Fonts and software
+- Poppins · The Poppins Project Authors, SIL Open Font License 1.1 · https://github.com/itfoundry/Poppins
+- Space Grotesk · The Space Grotesk Project Authors, SIL Open Font License 1.1 · https://github.com/floriankarsten/space-grotesk
+- three.js 0.185.1 · MIT, © 2010–2026 three.js authors · https://threejs.org
+
+== Di Modolo Digital Studio / Von Modolo Digital Studio / By Modolo Digital Studio
+Logo e marchio, il ritratto di Francesco, le schermate di bjstudiodebelleza.ch e zurikey.ch, la home di modolodigitalstudio.ch sul portatile, la ripresa della borsetta sugli schermi di telefono e fotocamera, il QR del biglietto digitale. Insegna, vinile sul vetro, tabella dei prezzi, lavagna e biglietti da visita sono disegnati a codice con i testi veri del sito.
+Logo und Marke, das Porträt von Francesco, die Screenshots von bjstudiodebelleza.ch und zurikey.ch, die Startseite von modolodigitalstudio.ch auf dem Laptop, die Aufnahme der Tasche auf den Displays von Handy und Kamera, der QR-Code der digitalen Visitenkarte. Schriftzug, Vinyl auf dem Glas, Preistafel, Kreidetafel und Visitenkarten sind im Code gezeichnet, mit den echten Texten der Website.
+Logo and brand, Francesco's portrait, the screenshots of bjstudiodebelleza.ch and zurikey.ch, the modolodigitalstudio.ch home page on the laptop, the footage of the bag on the phone and camera displays, the QR code of the digital card. The sign, the vinyl on the glass, the price board, the chalkboard and the business cards are drawn in code with the real texts of the site.
+
+== three.js 0.185.1 · MIT License
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+== Caratteri: Poppins e Space Grotesk · SIL Open Font License 1.1
+
+Copyright 2020 The Poppins Project Authors (https://github.com/itfoundry/Poppins)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+

@@ -13,6 +13,7 @@ export type FooterCopy = {
   cities: readonly [winterthur: string, zuerich: string, schweiz: string]; // LOCAL_CITIES order
   moreHeading: string;
   more: readonly [imprint: string, privacy: string, card: string, instagram: string];
+  studio3d: string; // → lib/studio3d.ts, after the card; same words as NAV_COPY[lang].studio3d
   bottom: string;
   newTab: string;
 };
@@ -28,6 +29,7 @@ export const FOOTER: Record<Locale, FooterCopy> = {
     cities: ["Winterthur", "Zürich", "Schweiz"],
     moreHeading: "Weiteres",
     more: ["Impressum", "Datenschutz", "Visitenkarte", "Instagram"],
+    studio3d: "Studio in 3D",
     bottom: "© 2026 Modolo Digital Studio",
     newTab: "(öffnet in neuem Tab)",
   },
@@ -41,6 +43,7 @@ export const FOOTER: Record<Locale, FooterCopy> = {
     cities: ["Winterthur", "Zurigo", "Svizzera"],
     moreHeading: "Altro",
     more: ["Note legali", "Privacy", "Biglietto da visita", "Instagram"],
+    studio3d: "Studio 3D",
     bottom: "© 2026 Modolo Digital Studio",
     newTab: "(si apre in una nuova scheda)",
   },
@@ -54,6 +57,7 @@ export const FOOTER: Record<Locale, FooterCopy> = {
     cities: ["Winterthur", "Zürich", "Switzerland"],
     moreHeading: "More",
     more: ["Legal notice", "Privacy", "Business card", "Instagram"],
+    studio3d: "3D studio",
     bottom: "© 2026 Modolo Digital Studio",
     newTab: "(opens in a new tab)",
   },

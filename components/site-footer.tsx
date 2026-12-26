@@ -7,6 +7,7 @@ import { SERVICE_META } from "@/lib/site-data";
 import { LOCAL_CITIES } from "@/lib/local-seo";
 import { googleProfileUrl } from "@/lib/review-links";
 import { waHref } from "@/lib/whatsapp";
+import { studio3dHref } from "@/lib/studio3d";
 import { FOOTER } from "@/content/home/footer";
 import { PREFILL } from "@/content/home/prefills";
 import { ByRegion } from "@/components/home/region";
@@ -118,6 +119,8 @@ export default function SiteFooter({ lang }: { lang: Locale; marker?: string }) 
               {/* The digital business card: deliberately its only entry point from the site (noindex,
                   not in the nav or the sitemap). */}
               <li><Link href={localizedHref(lang, "/biglietto")} prefetch={false} className={LINK}>{t.more[2]}</Link></li>
+              {/* The 3D studio: a static file outside the router (lib/studio3d.ts), so a plain <a>. */}
+              <li><a href={studio3dHref(lang)} className={LINK}>{t.studio3d}</a></li>
               <li>
                 <a href={SITE.instagram} target="_blank" rel="noopener noreferrer" className={`group gap-1 ${LINK}`}>
                   {t.more[3]}

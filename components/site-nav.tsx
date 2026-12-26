@@ -16,6 +16,7 @@ import { LOCALES, localizedHref, stripLocale, canonicalizeSlugPath, type Locale 
 import { NAV_COPY, NAV_LINK_HREF, NAV_DRAWER_HREF } from "@/content/home/nav";
 import { PREFILL } from "@/content/home/prefills";
 import { waHref } from "@/lib/whatsapp";
+import { studio3dHref } from "@/lib/studio3d";
 import { useRegion } from "@/components/use-region";
 
 type NavLink = { href: string; label: string };
@@ -66,6 +67,49 @@ export function WhatsAppGlyph(props: SVGProps<SVGSVGElement>) {
     </svg>
   );
 }
+
+/**
+ * The 3D studio's mark: one isometric cube drawn on the 16 px grid, the lid filled lightly so it
+ * reads as a solid at that size. Decorative: the link's aria-label carries the name.
+ */
+function CubeGlyph(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round" aria-hidden="true" focusable="false" {...props}>
+      <path d="M8 1.6 14 5 8 8.4 2 5Z" fill="currentColor" fillOpacity="0.28" />
+      <path d="M2 5v6.4l6 3.4 6-3.4V5M8 8.4v6.4" />
+    </svg>
+  );
+}
+
+// Which form of the homepage 3D pill shows at which width, per language. Decided by measuring the
+// bar (logo, links, pill, language, WhatsApp, burger) in its three states: the logo, language menu,
+// WhatsApp and burger keep their place; from 1024 px, where the links row shows, that row shifts
+// left by the pill plus one gap (it never wraps or shrinks), and every neighbour keeps >= 8 px.
+//   below 360 px: no pill, the drawer row stays;
+//   360-389: a 40 px round "3D", the size of the burger (the 67 px form with the cube would push
+//     the burger into the bar's right padding below about 382 px; 360 px is the common Android width);
+//   390-599: the cube and "3D"; from 600: the full label (125-145 px);
+//   German only, 1024-1059: "3D" again, because the links row takes the room ("Studio in 3D" fits
+//     the German bar from about 1044 px).
+// Static strings, so Tailwind finds them. All arbitrary min-[...] variants (no `lg:` in between):
+// Tailwind sorts those by value, so the later breakpoint reliably wins.
+const STUDIO3D: Record<Locale, { pill: string; full: string; short: string }> = {
+  de: {
+    pill: "hidden min-[360px]:inline-flex justify-center min-[360px]:w-10 min-[390px]:w-auto gap-1.5 min-[390px]:px-3 min-[600px]:gap-2 min-[600px]:px-4 min-[1024px]:gap-1.5 min-[1024px]:px-3 min-[1060px]:gap-2 min-[1060px]:px-4",
+    full: "hidden min-[600px]:inline min-[1024px]:hidden min-[1060px]:inline",
+    short: "min-[600px]:hidden min-[1024px]:inline min-[1060px]:hidden",
+  },
+  it: {
+    pill: "hidden min-[360px]:inline-flex justify-center min-[360px]:w-10 min-[390px]:w-auto gap-1.5 min-[390px]:px-3 min-[600px]:gap-2 min-[600px]:px-4",
+    full: "hidden min-[600px]:inline",
+    short: "min-[600px]:hidden",
+  },
+  en: {
+    pill: "hidden min-[360px]:inline-flex justify-center min-[360px]:w-10 min-[390px]:w-auto gap-1.5 min-[390px]:px-3 min-[600px]:gap-2 min-[600px]:px-4",
+    full: "hidden min-[600px]:inline",
+    short: "min-[600px]:hidden",
+  },
+};
 
 // Persist the chosen locale so proxy.ts keeps the visitor in it on later visits.
 // Module-level (not inside the component) so it stays a plain browser side effect.
@@ -490,6 +534,21 @@ export default function SiteNav({
                   </li>
                 ))}
               </ul>
+              {/* The 3D studio: outlined, so the WhatsApp pill stays the only filled one. A plain <a>
+                  (static file, lib/studio3d.ts). Label-in-name: the visible "3D" is part of the
+                  full aria-label. The form per width comes from STUDIO3D. */}
+              <a
+                href={studio3dHref(lang)}
+                data-nav-3d
+                aria-label={t.studio3d}
+                className={`${STUDIO3D[lang].pill} h-10 items-center rounded-full border text-sm font-medium tracking-wide whitespace-nowrap ${fade} ${
+                  film ? "border-[#e8c877]/60 text-[#f6f1e7] hover:border-[#e8c877] hover:bg-[#e8c877]/10" : c.cta
+                } ${o.focus}`}
+              >
+                <CubeGlyph className={`hidden h-4 w-4 shrink-0 min-[390px]:block ${film ? "text-[#e8c877]" : ""}`} />
+                <span data-full className={STUDIO3D[lang].full}>{t.studio3d}</span>
+                <span data-short className={STUDIO3D[lang].short}>{t.studio3dShort}</span>
+              </a>
               {langMenu()}
               <a
                 href={wa}
@@ -608,6 +667,18 @@ export default function SiteNav({
                   {t.drawer[0]}
                 </a>
                 <ul className="mt-4 flex flex-col">
+                  {/* The 3D studio, right under WhatsApp: a row of its own, outside `drawer` and
+                      NAV_DRAWER_HREF (those two are paired by index). Same row, in gold ink. */}
+                  <li>
+                    <a
+                      href={studio3dHref(lang)}
+                      onClick={() => setOpen(false)}
+                      className="flex items-center gap-3 py-3 text-lg font-light tracking-wider border-b border-[#1F1B16]/[0.06] text-[var(--color-gold-ink)] transition-colors hover:text-[#1F1B16]"
+                    >
+                      <CubeGlyph className="h-4 w-4 shrink-0" />
+                      {t.studio3d}
+                    </a>
+                  </li>
                   {NAV_DRAWER_HREF.map((href, i) => (
                     <li key={href}>
                       <a
