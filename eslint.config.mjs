@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // The prebuilt 3D studio served at /3d: minified bundles (up to 7 MB), not source of this repo.
+    "public/3d/**",
   ]),
 ]);
 

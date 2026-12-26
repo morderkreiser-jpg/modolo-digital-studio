@@ -1,0 +1,3 @@
+# public/3d is the prebuilt 3D studio: its file names carry a content hash and the published files
+# are compared by sha256 after each deploy, so git must keep the bytes exactly (core.autocrlf is on).
+public/3d/** -text linguist-vendored

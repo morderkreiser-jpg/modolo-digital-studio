@@ -11,6 +11,10 @@ export const NAV_COPY = {
     langButtonAria: "DE, Sprache wählen",
     burgerOpen: "Menü öffnen",
     burgerClose: "Menü schliessen",
+    // The 3D studio (lib/studio3d.ts): the same words as the studio's own entry button. The short
+    // form is the visible text where the full one does not fit; the accessible name stays full.
+    studio3d: "Studio in 3D",
+    studio3dShort: "3D",
   },
   it: {
     links: { arbeiten: "Lavori", preise: "Prezzi", ueberMich: "Chi sono", faq: "FAQ", kontakt: "Contatti" },
@@ -21,6 +25,8 @@ export const NAV_COPY = {
     langButtonAria: "IT, cambia lingua",
     burgerOpen: "Apri il menu",
     burgerClose: "Chiudi il menu",
+    studio3d: "Studio 3D",
+    studio3dShort: "3D",
   },
   en: {
     links: { arbeiten: "Work", preise: "Prices", ueberMich: "About", faq: "FAQ", kontakt: "Contact" },
@@ -31,6 +37,8 @@ export const NAV_COPY = {
     langButtonAria: "EN, change language",
     burgerOpen: "Open menu",
     burgerClose: "Close menu",
+    studio3d: "3D studio",
+    studio3dShort: "3D",
   },
 } as const;
 
