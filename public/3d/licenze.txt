@@ -32,10 +32,10 @@ Poly Haven, CC0 1.0 licence. Credit is not required, we give it anyway.
 - Brown Photostudio 02 · Sergej Majboroda · https://polyhaven.com/a/brown_photostudio_02
 - Studio Small 09 · Sergej Majboroda · https://polyhaven.com/a/studio_small_09
 
-== Veduta dalla vetrata / Blick aus dem Fenster / View from the window
-Panorama Winterthur di Nicola Dutoit (© nicoladutoit.ch), 26 maggio 2023, licenza CC BY-SA 4.0. Ridotto, proiettato in forma cilindrica, con luce e inquadratura adattate. La veduta adattata mantiene la licenza CC BY-SA 4.0. È la vista dal Goldenberg, non quella dalla sede.
-Panorama Winterthur von Nicola Dutoit (© nicoladutoit.ch), 26. Mai 2023, Lizenz CC BY-SA 4.0. Verkleinert, zylindrisch projiziert, in Licht und Ausschnitt angepasst. Die angepasste Ansicht steht ebenfalls unter CC BY-SA 4.0. Es ist die Aussicht vom Goldenberg, nicht die vom Studio.
-Panorama Winterthur by Nicola Dutoit (© nicoladutoit.ch), 26 May 2023, CC BY-SA 4.0 licence. Reduced in size, cylindrical projection, light and framing adapted. The adapted view keeps the CC BY-SA 4.0 licence. It is the view from the Goldenberg, not from the studio.
+== Veduta / Aussicht / View
+Panorama Winterthur di Nicola Dutoit (© nicoladutoit.ch), 26 maggio 2023, licenza CC BY-SA 4.0. Ridotto, proiettato in forma cilindrica, con luce e inquadratura adattate, prolungato a specchio e sfocato oltre i bordi. La veduta adattata mantiene la licenza CC BY-SA 4.0. È la vista dal Goldenberg, non quella dalla sede.
+Panorama Winterthur von Nicola Dutoit (© nicoladutoit.ch), 26. Mai 2023, Lizenz CC BY-SA 4.0. Verkleinert, zylindrisch projiziert, in Licht und Ausschnitt angepasst, an den Rändern gespiegelt und unscharf fortgesetzt. Die angepasste Ansicht steht ebenfalls unter CC BY-SA 4.0. Es ist die Aussicht vom Goldenberg, nicht die vom Studio.
+Panorama Winterthur by Nicola Dutoit (© nicoladutoit.ch), 26 May 2023, CC BY-SA 4.0 licence. Reduced in size, cylindrical projection, light and framing adapted, continued as a blurred mirror image beyond the edges. The adapted view keeps the CC BY-SA 4.0 licence. It is the view from the Goldenberg, not from the studio.
 - Panorama Winterthur · Nicola Dutoit · https://commons.wikimedia.org/wiki/File:Panorama_Winterthur.jpg
 - CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
 Pubblicazione: la veduta adattata è anche ricompressa in JPEG. Autore: Nicola Dutoit (Nicola.dutoit su Wikimedia Commons).
@@ -46,9 +46,9 @@ Kamera, Objektive, Akkus, Speicherkarten, Laptop, Handy, Mikrofone und Leuchte s
 Camera, lenses, batteries, memory cards, laptop, phone, microphones and light are drawn in code. The product names belong to their makers.
 
 == Figura / Figur / Figure
-La figura che cammina nello studio è un modello generico fatto con MakeHuman (licenza CC0 1.0). Non è il ritratto di Francesco.
-Die Figur, die durchs Studio geht, ist ein generisches Modell aus MakeHuman (Lizenz CC0 1.0). Sie ist kein Abbild von Francesco.
-The figure walking through the studio is a generic model made with MakeHuman (CC0 1.0 licence). It is not a likeness of Francesco.
+La figura che cammina nello studio è fatta con MakeHuman (licenza CC0 1.0) e si ispira a Francesco, ma non è un suo ritratto.
+Die Figur, die durchs Studio geht, ist mit MakeHuman gebaut (Lizenz CC0 1.0). Sie ist Francesco nachempfunden, aber kein Porträt.
+The figure walking through the studio is built with MakeHuman (CC0 1.0 licence) and modelled on Francesco, but it is not a portrait of him.
 - MakeHuman · MakeHuman Community, CC0 1.0 · https://makehumancommunity.org
 
 == Film della prima schermata / Film auf der Startseite / Film on the start screen
